@@ -344,14 +344,14 @@ These results demonstrate functional progress. Formal performance benchmarking, 
 | Pairwise sequence alignment | Implemented |
 | Pairwise alignment API | Implemented |
 | Sequence Alignment frontend | Implemented |
-| Multiple sequence alignment | Not yet implemented |
-| Protein structure parsing | Not yet implemented |
-| 3D protein visualization | Not yet implemented |
-| Synchronized MSA and structure visualization | Not yet implemented |
+| Multiple sequence alignment | FASTA/CLUSTALW MSA import and MSA visualization implemented |
+| Protein structure parsing | PDB parsing and normalized chain/residue/atom models implemented |
+| 3D protein visualization | Mol* interactive PDB workspace implemented |
+| Synchronized MSA and structure visualization | Alignment-to-residue mapping and frontend selection events implemented |
 | Full SBML package coverage | Not yet implemented |
 | SBGN integration | Planned |
 | UNICON integration | Planned |
-| External biological database adapters | Planned |
+| External biological database adapters | RCSB PDB retrieval and UniProt cross-reference implemented |
 | AI-assisted biological analysis | Future research direction |
 
 ## 9. Future Development
@@ -420,6 +420,18 @@ Similarly, collaboration with the Project 9 community can help guide the sequenc
 The intention is to align implementation decisions with existing community work wherever possible rather than independently duplicating established tools.
 
 ## 11. Software and Repository
+
+## 11.1 Release verification
+
+The current prototype is verified by:
+
+- 880+ automated backend tests covering pathway, pairwise alignment, MSA, PDB, mapping, and interoperability workflows.
+- Backend Ruff lint passing.
+- Frontend ESLint passing.
+- Frontend production build passing.
+- CI workflow covering backend tests/lint and frontend lint/build.
+
+This verification establishes the implemented prototype. It does not imply complete SBML specification coverage or complete Project 9/Synchronized MSA and 3D structure interoperability.
 
 The Aditi repository is available at:
 

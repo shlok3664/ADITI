@@ -15,8 +15,8 @@ from aditi.modules.sequence_alignment.scoring.substitution_matrix import (
 )
 
 __all__ = [
-    "AffineGapPenalty",
     "BLOSUM62",
+    "AffineGapPenalty",
     "GapPenalty",
     "LinearGapPenalty",
     "ScoringScheme",

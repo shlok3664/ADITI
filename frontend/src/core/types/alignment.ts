@@ -68,3 +68,52 @@ export interface SequenceAlignmentResponse {
   identity_percentage: number;
   similarity_percentage: number | null;
 }
+
+export type MSAFormat = "fasta" | "clustal";
+
+export interface MSAImportRequest {
+  source: string;
+  format: MSAFormat;
+  alphabet: SequenceAlphabet;
+}
+
+export interface MSASequence {
+  sequence_identity: string;
+  sequence_name: string;
+  residues: string;
+  position_mapping: Array<number | null>;
+  gap_count: number;
+}
+
+export interface MultipleSequenceAlignmentResponse {
+  aligned_sequences: MSASequence[];
+  sequence_count: number;
+  alignment_length: number;
+  consensus: string;
+  conservation_scores: number[];
+  gap_count: number;
+}
+
+export interface AlignmentStructureMappingRequest {
+  aligned_residues: string;
+  position_mapping: Array<number | null>;
+  chain_identifier: string;
+  residue_numbers: number[];
+  residue_offset: number;
+}
+
+export interface AlignmentStructureMappingEntry {
+  alignment_position: number;
+  sequence_position: number | null;
+  residue_number: number | null;
+  chain_identifier: string | null;
+  status: "mapped" | "alignment_gap" | "missing_residue";
+}
+
+export interface AlignmentStructureMappingResponse {
+  sequence_identity: string;
+  chain_identifier: string;
+  entries: AlignmentStructureMappingEntry[];
+  mapped_count: number;
+  missing_count: number;
+}

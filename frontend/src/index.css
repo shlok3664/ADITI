@@ -1,8 +1,10 @@
 
 :root {
-  font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: #252a30;
-  background: #ffffff;
+  font-family: var(--font-ui);
+  color: var(--color-text);
+  background: var(--color-background);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -10,22 +12,6 @@
   -moz-osx-font-smoothing: grayscale;
   font-optical-sizing: auto;
   font-weight: 400;
-
-  --color-background: #ffffff;
-  --color-sidebar: #fafafa;
-  --color-surface: #ffffff;
-  --color-surface-raised: #f5f5f5;
-  --color-border: #dedede;
-
-  --color-text: #252a30;
-  --color-muted: #626970;
-  --color-subtle: #858b91;
-
-  --color-accent: #496b5a;
-  --color-accent-soft: #edf2ee;
-
-  --color-input: #ffffff;
-  --color-hover: #f3f4f4;
 }
 
 * {
@@ -36,14 +22,16 @@ html,
 body,
 #root {
   width: 100%;
-  min-width: 320px;
+  min-width: 360px;
+  height: 100%;
   min-height: 100%;
   margin: 0;
 }
 
 body {
-  min-height: 100vh;
+  min-height: 100dvh;
   overflow: hidden;
+  background: var(--color-background);
 }
 
 button,
@@ -61,11 +49,28 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #718b7b;
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }
 
 ::selection {
-  color: #202820;
-  background: #dce6df;
+  color: var(--color-text);
+  background: var(--color-accent-soft);
+}
+
+* {
+  scrollbar-color: var(--color-border) transparent;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 4px;
+  background: var(--color-border);
+  background-clip: padding-box;
 }

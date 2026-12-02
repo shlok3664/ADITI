@@ -66,15 +66,9 @@ export function PathwayExplorerPanel({
       className={`pathway-side-panel pathway-explorer ${
         isOpen ? "panel-open" : "panel-closed"
       }`}
-      aria-hidden={!isOpen}
     >
       <div className="pathway-panel-header">
-        <div>
-          <span className="pathway-panel-eyebrow">
-            PATHWAY CONTENTS
-          </span>
-          <h3>Explorer</h3>
-        </div>
+        <h3>Explorer</h3>
 
         <button
           type="button"
@@ -220,15 +214,9 @@ export function PathwayPropertiesPanel({
       className={`pathway-side-panel pathway-properties ${
         isOpen ? "panel-open" : "panel-closed"
       }`}
-      aria-hidden={!isOpen}
     >
       <div className="pathway-panel-header">
-        <div>
-          <span className="pathway-panel-eyebrow">
-            NODE INSPECTOR
-          </span>
-          <h3>Properties</h3>
-        </div>
+        <h3>Inspector</h3>
 
         <button
           type="button"
@@ -251,17 +239,13 @@ export function PathwayPropertiesPanel({
             </span>
 
             <div>
-              <span className="property-node-type">
-                {selectedNode.node_type}
-              </span>
+              <span className="property-node-type">{selectedNode.node_type}</span>
               <h4>{selectedNode.label}</h4>
             </div>
           </div>
 
           <div className="property-section">
-            <span className="property-section-title">
-              IDENTIFICATION
-            </span>
+            <span className="property-section-title">Identification</span>
 
             <div className="property-row">
               <span>Identity</span>
@@ -274,15 +258,13 @@ export function PathwayPropertiesPanel({
             </div>
 
             <div className="property-row">
-              <span>Connections</span>
+              <span>Links</span>
               <strong>{connectedNodes.length}</strong>
             </div>
           </div>
 
           <div className="property-section">
-            <span className="property-section-title">
-              CONNECTED NODES
-            </span>
+            <span className="property-section-title">Connected nodes</span>
 
             {connectedNodes.length > 0 ? (
               <div className="property-connections">
@@ -333,12 +315,7 @@ export function PathwayPropertiesPanel({
         </>
       ) : (
         <div className="property-selection-empty">
-          <div className="property-empty-symbol">⌖</div>
-          <strong>No node selected</strong>
-          <p>
-            Select a metabolite or reaction in the graph or
-            pathway explorer to inspect its properties.
-          </p>
+          <p>Select a node to inspect its properties.</p>
         </div>
       )}
     </aside>

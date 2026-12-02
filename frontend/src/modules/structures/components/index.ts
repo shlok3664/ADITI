@@ -1,0 +1,1 @@
+export { ProteinStructureWorkspace } from "./ProteinStructureWorkspace";

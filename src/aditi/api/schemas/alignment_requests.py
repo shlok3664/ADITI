@@ -127,3 +127,11 @@ class SequenceAlignmentRequest(AlignmentRequestModel):
             )
 
         return self
+
+
+class MSAImportRequest(AlignmentRequestModel):
+    """Request to import an existing multiple sequence alignment."""
+
+    source: str = Field(min_length=1)
+    format: Literal["fasta", "clustal"]
+    alphabet: SequenceAlphabet

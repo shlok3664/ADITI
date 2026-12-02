@@ -1,17 +1,32 @@
-import { useRef, useState } from "react";
+import {
+  forwardRef,
+  useCallback,
+  useImperativeHandle,
+  useState,
+} from "react";
 
 import { ApiError } from "../../../core/api";
 import type {
   PathwayLayoutId,
   PathwaySceneResponse,
 } from "../../../core/types";
+import {
+  Button,
+  Dropzone,
+  Select,
+  Toast,
+} from "../../../shared/ui/components";
 import { pathwayApi } from "../services";
 
 import "./SBMLImportPanel.css";
 
 interface SBMLImportPanelProps {
   availableLayouts: string[];
-  onImported: (scene: PathwaySceneResponse) => void;
+  onImported: (scene: PathwaySceneResponse, fileName: string) => void;
+}
+
+export interface SBMLImportPanelHandle {
+  selectDroppedFile: (file: File) => void;
 }
 
 type ImportStatus = "idle" | "loading" | "success" | "error";
@@ -21,10 +36,21 @@ const SUPPORTED_LAYOUTS: PathwayLayoutId[] = [
   "force-directed",
 ];
 
-function isSupportedLayout(
-  value: string,
-): value is PathwayLayoutId {
+function isSupportedLayout(value: string): value is PathwayLayoutId {
   return SUPPORTED_LAYOUTS.includes(value as PathwayLayoutId);
+}
+
+function isSupportedSbmlFile(file: File): boolean {
+  const acceptedTypes = [
+    "application/sbml+xml",
+    "application/xml",
+    "text/xml",
+  ];
+
+  return (
+    /\.(xml|sbml)$/i.test(file.name) ||
+    acceptedTypes.includes(file.type.toLowerCase())
+  );
 }
 
 function getErrorMessage(error: unknown): string {
@@ -51,52 +77,55 @@ function getErrorMessage(error: unknown): string {
   return "An unexpected error occurred while importing the SBML document.";
 }
 
-export function SBMLImportPanel({
-  availableLayouts,
-  onImported,
-}: SBMLImportPanelProps) {
-  const fileInputRef = useRef<HTMLInputElement>(null);
-
+export const SBMLImportPanel = forwardRef<
+  SBMLImportPanelHandle,
+  SBMLImportPanelProps
+>(function SBMLImportPanel({ availableLayouts, onImported }, ref) {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [layoutId, setLayoutId] =
     useState<PathwayLayoutId>("hierarchical");
-
   const [status, setStatus] = useState<ImportStatus>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [successMessage, setSuccessMessage] = useState<string | null>(null);
 
-  const [successMessage, setSuccessMessage] = useState<string | null>(
-    null,
-  );
+  const supportedLayouts = availableLayouts.filter(isSupportedLayout);
+  const effectiveLayout = supportedLayouts.includes(layoutId)
+    ? layoutId
+    : supportedLayouts[0] ?? "hierarchical";
 
-  const supportedLayouts = availableLayouts.filter(
-    isSupportedLayout,
-  );
-
-  const effectiveLayout =
-    supportedLayouts.includes(layoutId)
-      ? layoutId
-      : supportedLayouts[0] ?? "hierarchical";
-
-  function handleFileChange(
-    event: React.ChangeEvent<HTMLInputElement>,
-  ): void {
-    const file = event.target.files?.[0] ?? null;
-
+  const handleFileSelect = useCallback((file: File) => {
     setSelectedFile(file);
     setErrorMessage(null);
     setSuccessMessage(null);
     setStatus("idle");
-  }
+  }, []);
 
-  function handleRemoveFile(): void {
+  const handleFileRejected = useCallback(() => {
+    setSelectedFile(null);
+    setErrorMessage("Choose an XML or SBML document.");
+    setSuccessMessage(null);
+    setStatus("error");
+  }, []);
+
+  useImperativeHandle(
+    ref,
+    () => ({
+      selectDroppedFile(file) {
+        if (isSupportedSbmlFile(file)) {
+          handleFileSelect(file);
+        } else {
+          handleFileRejected();
+        }
+      },
+    }),
+    [handleFileRejected, handleFileSelect],
+  );
+
+  function handleRemoveFile() {
     setSelectedFile(null);
     setErrorMessage(null);
     setSuccessMessage(null);
     setStatus("idle");
-
-    if (fileInputRef.current) {
-      fileInputRef.current.value = "";
-    }
   }
 
   async function handleImport(): Promise<void> {
@@ -117,17 +146,10 @@ export function SBMLImportPanel({
     setSuccessMessage(null);
 
     try {
-      const scene = await pathwayApi.importSBML(
-        selectedFile,
-        effectiveLayout,
-      );
-
-      onImported(scene);
-
+      const scene = await pathwayApi.importSBML(selectedFile, effectiveLayout);
+      onImported(scene, selectedFile.name);
       setStatus("success");
-      setSuccessMessage(
-        `Successfully imported ${selectedFile.name}.`,
-      );
+      setSuccessMessage(`Successfully imported ${selectedFile.name}.`);
     } catch (error) {
       setStatus("error");
       setErrorMessage(getErrorMessage(error));
@@ -135,168 +157,93 @@ export function SBMLImportPanel({
   }
 
   return (
-    <section className="sbml-import-panel">
-      <div className="sbml-panel-heading">
-        <div>
-          <div className="sbml-eyebrow">BIOLOGICAL DATA IMPORT</div>
-          <h2>Import pathway</h2>
-          <p>
-            Load a Systems Biology Markup Language document to
-            generate a metabolic pathway visualization.
-          </p>
-        </div>
-
-        <div className="sbml-file-icon">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
-            <path d="M13 2v7h7" />
-            <path d="M12 18v-6" />
-            <path d="m9 15 3-3 3 3" />
-          </svg>
-        </div>
-      </div>
-
-      <div className="sbml-form">
-        <div className="sbml-field">
-          <label className="sbml-field-label" htmlFor="sbml-file">
-            SBML DOCUMENT
-          </label>
-
-          <input
-            ref={fileInputRef}
-            id="sbml-file"
-            className="sbml-file-input"
-            type="file"
+    <section className="sbml-import-panel" aria-label="Pathway import">
+      <div className="sbml-toolbar-row">
+        <div className="sbml-file-control">
+          <Dropzone
             accept=".xml,.sbml,application/sbml+xml,application/xml,text/xml"
-            onChange={handleFileChange}
+            file={selectedFile}
+            onFileSelect={handleFileSelect}
+            onFileRejected={handleFileRejected}
+            onRemove={handleRemoveFile}
             disabled={status === "loading"}
+            label="Open SBML file"
+            description="Choose an XML or SBML document"
+            buttonLabel="Open SBML…"
           />
-
-          {selectedFile ? (
-            <div className="sbml-selected-file">
-              <div className="sbml-selected-file-icon">XML</div>
-
-              <div className="sbml-file-details">
-                <span className="sbml-file-name">
-                  {selectedFile.name}
-                </span>
-
-                <span className="sbml-file-size">
-                  {(selectedFile.size / 1024).toFixed(1)} KB
-                </span>
-              </div>
-
-              <button
-                type="button"
-                className="sbml-remove-button"
-                onClick={handleRemoveFile}
-                disabled={status === "loading"}
-                aria-label="Remove selected file"
-              >
-                ×
-              </button>
-            </div>
-          ) : (
-            <label
-              className="sbml-dropzone"
-              htmlFor="sbml-file"
-            >
-              <span className="sbml-dropzone-symbol">+</span>
-              <span className="sbml-dropzone-title">
-                Choose an SBML file
-              </span>
-              <span className="sbml-dropzone-description">
-                XML or SBML document
-              </span>
-            </label>
-          )}
         </div>
 
-        <div className="sbml-field">
-          <label
-            className="sbml-field-label"
-            htmlFor="sbml-layout"
-          >
-            VISUALIZATION LAYOUT
-          </label>
-
-          <select
+        <div className="sbml-layout">
+          <Select
             id="sbml-layout"
-            className="sbml-layout-select"
+            label="Layout"
             value={effectiveLayout}
             onChange={(event) => {
               if (isSupportedLayout(event.target.value)) {
                 setLayoutId(event.target.value);
               }
             }}
-            disabled={
-              status === "loading" ||
-              supportedLayouts.length === 0
-            }
+            disabled={status === "loading" || supportedLayouts.length === 0}
           >
             {supportedLayouts.map((layout) => (
               <option key={layout} value={layout}>
-                {layout === "hierarchical"
-                  ? "Hierarchical"
-                  : "Force Directed"}
+                {layout === "hierarchical" ? "Hierarchical" : "Force directed"}
               </option>
             ))}
-          </select>
+          </Select>
         </div>
 
-        <button
+        <Button
           type="button"
+          variant="primary"
           className="sbml-import-button"
+          loading={status === "loading"}
           onClick={() => void handleImport()}
-          disabled={
-            !selectedFile ||
-            status === "loading" ||
-            supportedLayouts.length === 0
-          }
+          disabled={!selectedFile || supportedLayouts.length === 0}
         >
-          {status === "loading" ? (
-            <>
-              <span className="sbml-spinner" />
-              Importing pathway...
-            </>
-          ) : (
-            <>
-              <span>Import pathway</span>
-              <span>→</span>
-            </>
-          )}
-        </button>
+          Import pathway
+        </Button>
+
+        <a
+          className="sbml-sample-link"
+          href="https://www.ebi.ac.uk/biomodels/BIOMD0000000575"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Sample file
+        </a>
       </div>
 
       {status === "error" && errorMessage && (
-        <div className="sbml-feedback sbml-feedback-error" role="alert">
-          <strong>Import failed</strong>
-          <span>{errorMessage}</span>
+        <div className="sbml-feedback">
+          <Toast
+            variant="error"
+            title="Import failed"
+            onDismiss={() => setErrorMessage(null)}
+          >
+            {errorMessage}
+          </Toast>
+          {selectedFile && (
+            <Button
+              type="button"
+              variant="secondary"
+              onClick={() => void handleImport()}
+            >
+              Retry import
+            </Button>
+          )}
         </div>
       )}
 
       {status === "success" && successMessage && (
-        <div
-          className="sbml-feedback sbml-feedback-success"
-          role="status"
+        <Toast
+          variant="success"
+          title="Import successful"
+          onDismiss={() => setSuccessMessage(null)}
         >
-          <strong>Import successful</strong>
-          <span>{successMessage}</span>
-        </div>
+          {successMessage}
+        </Toast>
       )}
-
-      <div className="sbml-panel-footer">
-        <span>FORMAT: SBML CORE XML</span>
-        <span>PROCESSING: LOCAL BACKEND</span>
-      </div>
     </section>
   );
-}
+});

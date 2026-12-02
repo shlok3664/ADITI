@@ -31,30 +31,30 @@ def test_converter_deduplicates_repeated_modifier_species() -> None:
                 reactants=(
                     ParsedReactionParticipant(
                         metabolite_identifier="A",
-                        coefficient=Decimal("1"),
+                        coefficient=Decimal(1),
                     ),
                 ),
                 products=(
                     ParsedReactionParticipant(
                         metabolite_identifier="B",
-                        coefficient=Decimal("1"),
+                        coefficient=Decimal(1),
                     ),
                 ),
                 reversible=False,
                 modifiers=(
                     ParsedReactionParticipant(
                         metabolite_identifier="A",
-                        coefficient=Decimal("1"),
+                        coefficient=Decimal(1),
                         metaid="modifier_one",
                     ),
                     ParsedReactionParticipant(
                         metabolite_identifier="A",
-                        coefficient=Decimal("1"),
+                        coefficient=Decimal(1),
                         metaid="modifier_two",
                     ),
                     ParsedReactionParticipant(
                         metabolite_identifier="A",
-                        coefficient=Decimal("1"),
+                        coefficient=Decimal(1),
                         metaid="modifier_three",
                     ),
                 ),
@@ -78,7 +78,7 @@ def test_converter_deduplicates_repeated_modifier_species() -> None:
     )
 
     assert reaction.modifiers[0].metabolite.name == "Alpha"
-    assert reaction.modifiers[0].coefficient == Decimal("1")
+    assert reaction.modifiers[0].coefficient == Decimal(1)
 
 
 def test_converter_preserves_distinct_modifier_species() -> None:

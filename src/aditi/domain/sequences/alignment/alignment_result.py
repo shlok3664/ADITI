@@ -76,15 +76,14 @@ class AlignmentResult:
                 "Identical positions must be a non-negative integer."
             )
 
-        if self.similar_positions is not None:
-            if (
-                isinstance(self.similar_positions, bool)
-                or not isinstance(self.similar_positions, int)
-                or self.similar_positions < 0
-            ):
-                raise ValueError(
-                    "Similar positions must be a non-negative integer."
-                )
+        if self.similar_positions is not None and (
+            isinstance(self.similar_positions, bool)
+            or not isinstance(self.similar_positions, int)
+            or self.similar_positions < 0
+        ):
+            raise ValueError(
+                "Similar positions must be a non-negative integer."
+            )
 
         aligned_lengths = {
             sequence.aligned_length

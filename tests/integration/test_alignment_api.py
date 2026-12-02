@@ -241,3 +241,38 @@ def test_openapi_schema_includes_pairwise_alignment_endpoint(
 
     assert "/api/v1/alignments/pairwise" in schema["paths"]
     assert "post" in schema["paths"]["/api/v1/alignments/pairwise"]
+
+
+def test_msa_endpoint_imports_aligned_fasta(
+    client: TestClient,
+) -> None:
+    response = client.post(
+        "/api/v1/alignments/msa/import",
+        json={
+            "source": ">seq1\nMKT--A\n>seq2\nMKTAAA\n",
+            "format": "fasta",
+            "alphabet": "protein",
+        },
+    )
+
+    assert response.status_code == 200
+    result = response.json()
+    assert result["sequence_count"] == 2
+    assert result["alignment_length"] == 6
+    assert result["consensus"] == "MKTAAA"
+    assert len(result["conservation_scores"]) == 6
+
+
+def test_msa_endpoint_rejects_misaligned_sequences(
+    client: TestClient,
+) -> None:
+    response = client.post(
+        "/api/v1/alignments/msa/import",
+        json={
+            "source": ">seq1\nMKT\n>seq2\nMKTAA\n",
+            "format": "fasta",
+            "alphabet": "protein",
+        },
+    )
+
+    assert response.status_code == 422

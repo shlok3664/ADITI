@@ -1,4 +1,5 @@
 
+import re
 from decimal import Decimal
 
 import pytest
@@ -228,22 +229,75 @@ def test_parser_rejects_invalid_reversible_value(parser):
 
 
 def test_parser_rejects_reaction_without_products(parser):
+    document = sample_sbml()
+    document = re.sub(
+        r"<listOfReactants>.*?</listOfReactants>",
+        "<listOfReactants/>",
+        document,
+        flags=re.DOTALL,
+    )
+    document = re.sub(
+        r"<listOfProducts>.*?</listOfProducts>",
+        "<listOfProducts/>",
+        document,
+        flags=re.DOTALL,
+    )
+
+    with pytest.raises(SBMLParseError, match="at least one reactant or one product"):
+        parser.parse(document)
+
+
+def test_parser_supports_reactant_only_reaction(parser):
+    document = re.sub(
+        r"<listOfProducts>.*?</listOfProducts>",
+        "",
+        sample_sbml(),
+        flags=re.DOTALL,
+    )
+
+    result = parser.parse(document)
+
+    assert len(result.reactions[0].reactants) == 1
+    assert result.reactions[0].products == ()
+
+
+def test_parser_supports_product_only_reaction(parser):
+    document = re.sub(
+        r"<listOfReactants>.*?</listOfReactants>",
+        "",
+        sample_sbml(),
+        flags=re.DOTALL,
+    )
+
+    result = parser.parse(document)
+
+    assert result.reactions[0].reactants == ()
+    assert len(result.reactions[0].products) == 1
+
+
+def test_parser_rejects_unknown_compartment(parser):
     document = sample_sbml().replace(
-        '<listOfProducts>',
-        '<listOfProducts>',
+        'compartment="cell"',
+        'compartment="missing"',
+        1,
     )
 
-    document = document.replace(
-        '<speciesReference species="g6p"',
-        '<!-- removed product --> <speciesReference species="g6p"',
+    with pytest.raises(SBMLParseError, match="unknown compartment"):
+        parser.parse(document)
+
+
+def test_parser_rejects_unsupported_stoichiometry_math(parser):
+    document = re.sub(
+        r'<speciesReference\s+species="glucose"\s+stoichiometry="1"\s*/>',
+        (
+            '<speciesReference species="glucose">'
+            '<stoichiometryMath><math/></stoichiometryMath>'
+            '</speciesReference>'
+        ),
+        sample_sbml(),
     )
 
-    document = document.replace(
-        '<!-- removed product --> <speciesReference species="g6p"',
-        '<!-- removed product -->',
-    )
-
-    with pytest.raises(SBMLParseError, match="at least one reactant"):
+    with pytest.raises(SBMLParseError, match="stoichiometryMath"):
         parser.parse(document)
 
 
@@ -266,7 +320,7 @@ def test_parser_supports_modifier_species_references(parser):
 
     assert len(reaction.modifiers) == 1
     assert reaction.modifiers[0].metabolite_identifier == "glucose"
-    assert reaction.modifiers[0].coefficient == Decimal("1")
+    assert reaction.modifiers[0].coefficient == Decimal(1)
 
 def test_parser_rejects_doctype_declarations(parser):
     document = """<!DOCTYPE sbml [

@@ -102,7 +102,7 @@ def test_parse_sequence_with_internal_whitespace(
 
 
 def test_parse_utf8_bytes(parser: FastaParser) -> None:
-    source = ">seq1 Human gene\nATGC".encode("utf-8")
+    source = b">seq1 Human gene\nATGC"
 
     records = parser.parse(source)
 

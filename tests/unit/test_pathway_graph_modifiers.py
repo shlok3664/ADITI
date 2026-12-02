@@ -23,19 +23,19 @@ def make_pathway() -> tuple[Pathway, Reaction, Metabolite]:
         reactants=(
             ReactionParticipant(
                 metabolite=glucose,
-                coefficient=Decimal("1"),
+                coefficient=Decimal(1),
             ),
         ),
         products=(
             ReactionParticipant(
                 metabolite=fructose,
-                coefficient=Decimal("1"),
+                coefficient=Decimal(1),
             ),
         ),
         modifiers=(
             ReactionParticipant(
                 metabolite=glucose,
-                coefficient=Decimal("1"),
+                coefficient=Decimal(1),
             ),
         ),
     )
@@ -65,7 +65,7 @@ def test_graph_creates_modifier_edge() -> None:
 
     assert edge.source_identity == glucose.identity
     assert edge.target_identity == reaction.identity
-    assert edge.coefficient == Decimal("1")
+    assert edge.coefficient == Decimal(1)
 
 
 def test_modifier_and_reactant_edges_remain_distinct() -> None:

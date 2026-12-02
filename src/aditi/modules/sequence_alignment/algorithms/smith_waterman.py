@@ -1,8 +1,6 @@
 
 from __future__ import annotations
 
-from typing import TypeAlias
-
 from aditi.domain.sequences.alignment import (
     AlignedSequence,
     AlignmentResult,
@@ -21,8 +19,7 @@ from aditi.modules.sequence_alignment.scoring.scoring_scheme import (
     SubstitutionScoringScheme,
 )
 
-
-_State: TypeAlias = str
+type _State = str
 
 _MATCH = "M"
 _GAP_IN_SECOND = "X"

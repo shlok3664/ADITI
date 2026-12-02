@@ -6,8 +6,8 @@ from aditi.api.schemas.alignments import SequenceAlignmentResponse
 from aditi.domain.sequences import BiologicalSequence
 from aditi.modules.sequence_alignment import AlignmentService
 from aditi.modules.sequence_alignment.scoring import (
-    AffineGapPenalty,
     BLOSUM62,
+    AffineGapPenalty,
     LinearGapPenalty,
     SimpleScoringScheme,
     SubstitutionScoringScheme,

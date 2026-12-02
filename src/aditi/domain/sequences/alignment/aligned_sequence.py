@@ -22,6 +22,7 @@ class AlignedSequence:
     sequence_identity: EntityIdentity
     residues: str
     position_mapping: tuple[int | None, ...]
+    name: str | None = None
 
     def __post_init__(self) -> None:
         if not isinstance(self.sequence_identity, EntityIdentity):
@@ -47,6 +48,18 @@ class AlignedSequence:
         if len(self.position_mapping) != len(self.residues):
             raise ValueError(
                 "Position mapping length must match aligned residue length."
+            )
+
+        if (
+            self.name is not None
+            and (
+                not isinstance(self.name, str)
+                or not self.name.strip()
+                or self.name != self.name.strip()
+            )
+        ):
+            raise ValueError(
+                "Aligned sequence name must be a non-empty trimmed string."
             )
 
         original_positions: list[int] = []

@@ -1,8 +1,8 @@
 
 import pytest
 
-from aditi.domain.sequences.alphabet import SequenceAlphabet
 from aditi.domain.sequences.alignment import AlignmentType
+from aditi.domain.sequences.alphabet import SequenceAlphabet
 from aditi.domain.sequences.biological_sequence import BiologicalSequence
 from aditi.modules.sequence_alignment import AlignmentService
 from aditi.modules.sequence_alignment.scoring import (

@@ -16,6 +16,7 @@ interface PathwayGraphProps {
   scene: PathwaySceneResponse;
   selectedNodeIdentity: string | null;
   onNodeSelect: (identity: string | null) => void;
+  themeMode: "light" | "dark";
 }
 
 function createGraphElements(
@@ -53,10 +54,17 @@ function createGraphElements(
   return [...nodes, ...edges];
 }
 
+function getGraphAnimationDuration(): number {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ? 0
+    : 120;
+}
+
 export function PathwayGraph({
   scene,
   selectedNodeIdentity,
   onNodeSelect,
+  themeMode,
 }: PathwayGraphProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const graphRef = useRef<Core | null>(null);
@@ -82,7 +90,7 @@ export function PathwayGraph({
         zoom: Math.max(graph.zoom(), 1.5),
       },
       {
-        duration: 400,
+        duration: getGraphAnimationDuration(),
         easing: "ease-in-out-cubic",
       },
     );
@@ -94,6 +102,27 @@ export function PathwayGraph({
     if (!container) {
       return;
     }
+
+    const palette =
+      themeMode === "dark"
+        ? {
+            background: "#0e0f11",
+            surface: "#151619",
+            surfaceAlt: "#1b1d21",
+            border: "#777a82",
+            text: "#f1f2f4",
+            muted: "#c0c2c7",
+            accent: "#6c93ff",
+          }
+        : {
+            background: "#fafaf7",
+            surface: "#ffffff",
+            surfaceAlt: "#f4f3ef",
+            border: "#77746d",
+            text: "#1c1b19",
+            muted: "#575653",
+            accent: "#1f4fd8",
+          };
 
     const graph = cytoscape({
       container,
@@ -107,14 +136,13 @@ export function PathwayGraph({
 
       minZoom: 0.1,
       maxZoom: 4,
-      wheelSensitivity: 0.2,
 
       style: [
         {
           selector: "node",
           style: {
             label: "data(label)",
-            color: "#e8edf7",
+            color: palette.text,
             "font-size": 12,
             "font-weight": 500,
             "text-wrap": "wrap",
@@ -132,9 +160,9 @@ export function PathwayGraph({
           selector: 'node[nodeType = "metabolite"]',
           style: {
             shape: "ellipse",
-            "background-color": "#173d38",
-            "border-color": "#438e78",
-            color: "#b7f0d9",
+            "background-color": palette.surfaceAlt,
+            "border-color": palette.border,
+            color: palette.text,
             width: 110,
             height: 58,
           },
@@ -143,9 +171,9 @@ export function PathwayGraph({
           selector: 'node[nodeType = "reaction"]',
           style: {
             shape: "round-rectangle",
-            "background-color": "#303b50",
-            "border-color": "#7289b4",
-            color: "#d7e2ff",
+            "background-color": palette.surface,
+            "border-color": palette.border,
+            color: palette.text,
             width: 120,
             height: 54,
           },
@@ -153,9 +181,9 @@ export function PathwayGraph({
         {
           selector: "node:selected",
           style: {
-            "border-color": "#72b99c",
+            "border-color": palette.accent,
             "border-width": 3,
-            "overlay-color": "#72b99c",
+            "overlay-color": palette.accent,
             "overlay-opacity": 0.12,
           },
         },
@@ -163,16 +191,16 @@ export function PathwayGraph({
           selector: "edge",
           style: {
             width: 2,
-            "line-color": "#64758b",
-            "target-arrow-color": "#72b99c",
+            "line-color": palette.muted,
+            "target-arrow-color": palette.muted,
             "target-arrow-shape": "triangle",
             "arrow-scale": 1.1,
             "curve-style": "bezier",
             label: "data(label)",
-            color: "#aebbd0",
+            color: palette.text,
             "font-size": 10,
             "font-weight": 500,
-            "text-background-color": "#101720",
+            "text-background-color": palette.background,
             "text-background-opacity": 0.9,
             "text-background-padding": "3px",
             "text-rotation": "autorotate",
@@ -182,24 +210,18 @@ export function PathwayGraph({
         },
         {
           selector: 'edge[role = "reactant"]',
-          style: {
-            "line-color": "#6688a8",
-            "target-arrow-color": "#6688a8",
-          },
+          style: { "line-style": "dashed" },
         },
         {
           selector: 'edge[role = "product"]',
-          style: {
-            "line-color": "#72b99c",
-            "target-arrow-color": "#72b99c",
-          },
+          style: { "line-style": "solid" },
         },
         {
           selector: "edge:selected",
           style: {
             width: 3,
-            "line-color": "#a9d9c5",
-            "target-arrow-color": "#a9d9c5",
+            "line-color": palette.accent,
+            "target-arrow-color": palette.accent,
           },
         },
       ],
@@ -250,7 +272,7 @@ export function PathwayGraph({
       graph.destroy();
       graphRef.current = null;
     };
-  }, [scene, onNodeSelect]);
+  }, [scene, onNodeSelect, themeMode]);
 
   useEffect(() => {
     const graph = graphRef.current;
@@ -295,7 +317,7 @@ export function PathwayGraph({
         },
       },
       {
-        duration: 350,
+        duration: getGraphAnimationDuration(),
         easing: "ease-in-out-cubic",
       },
     );
@@ -316,7 +338,7 @@ export function PathwayGraph({
         },
       },
       {
-        duration: 350,
+        duration: getGraphAnimationDuration(),
         easing: "ease-in-out-cubic",
       },
     );
@@ -351,6 +373,7 @@ export function PathwayGraph({
 
         <button
           type="button"
+          aria-label="Zoom in"
           onClick={() => {
             const graph = graphRef.current;
 
@@ -371,6 +394,7 @@ export function PathwayGraph({
 
         <button
           type="button"
+          aria-label="Zoom out"
           onClick={() => {
             const graph = graphRef.current;
 

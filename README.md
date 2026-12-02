@@ -4,10 +4,79 @@
 > **Foundation:** Project 22 — Open Pathway Maps: Scalable and FAIR Visualization of Metabolic Networks  
 > **Extension:** Project 9 — From Alignment to Insight: Synchronized MSA and 3D Structure Visualization  
 > **Architecture:** Modular, Actor-Oriented Runtime  
-> **Status:** Initial Architecture and Project Foundation  
+> **Status:** Working prototype with pathway, pairwise alignment, MSA import, PDB parsing, Mol* 3D rendering, mapping, and RCSB/UniProt interoperability foundations  
 > **Working Name:** Aditi
 
 ---
+
+# Quick Start
+
+## Backend
+
+Use Python 3.12 or newer:
+
+```powershell
+python -m pip install -e ".[dev]"
+python -m uvicorn aditi.api.main:app --reload
+```
+
+The API will be available at `http://127.0.0.1:8000`, with interactive documentation at `/docs`.
+
+## Frontend
+
+Use Node.js 20 or newer:
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+The frontend development server uses `http://localhost:5173`.
+
+## Verification
+
+```powershell
+python -m pytest -q
+python -m ruff check src tests
+
+cd frontend
+npm run lint
+npm run build
+```
+
+# Demo Runbook
+
+## Pathway demonstration
+
+1. Start the backend and frontend.
+2. Open the **Pathway Maps** workspace.
+3. Import `resources/test_data/real_models/BIOMD0000000575_url.xml`.
+4. Inspect the 134-node/332-edge real-model graph, explorer, properties, and layouts.
+
+## Pairwise alignment demonstration
+
+1. Open **Sequence Alignment**.
+2. Enter DNA, RNA, or protein sequences.
+3. Select global or local alignment.
+4. Compare simple, BLOSUM62, linear-gap, and affine-gap configurations.
+
+## MSA and structure demonstration
+
+1. Open **Sequence Alignment**.
+2. Import an aligned FASTA or CLUSTALW document.
+3. Set a PDB chain and residue offset.
+4. Generate the alignment-to-structure mapping.
+5. Open **Protein Structure** and render PDB text or retrieve a structure through the RCSB API.
+6. Select a mapped residue from the MSA mapping controls.
+
+## RCSB API demonstration
+
+```text
+GET http://127.0.0.1:8000/api/v1/structures/rcsb/1abc
+```
+
+The endpoint retrieves the public PDB coordinate file and returns Aditi's normalized structure representation.
 
 # 1. Project Overview
 

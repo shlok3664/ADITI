@@ -10,12 +10,14 @@ export type BackendStatus =
 export interface BackendStatusState {
   status: BackendStatus;
   availableLayouts: string[];
+  latencyMs: number | null;
   error: string | null;
 }
 
 const INITIAL_STATE: BackendStatusState = {
   status: "connecting",
   availableLayouts: [],
+  latencyMs: null,
   error: null,
 };
 
@@ -27,8 +29,10 @@ export function useBackendStatus(): BackendStatusState {
     let active = true;
 
     async function checkBackend(): Promise<void> {
+      const requestStartedAt = performance.now();
       try {
         const health = await pathwayApi.checkHealth();
+        const latencyMs = Math.round(performance.now() - requestStartedAt);
 
         if (
           health.application !== "Aditi" ||
@@ -46,6 +50,7 @@ export function useBackendStatus(): BackendStatusState {
         setState({
           status: "online",
           availableLayouts: [],
+          latencyMs,
           error: null,
         });
 
@@ -59,6 +64,7 @@ export function useBackendStatus(): BackendStatusState {
           setState({
             status: "online",
             availableLayouts: layouts,
+            latencyMs,
             error: null,
           });
         } catch (error) {
@@ -82,6 +88,7 @@ export function useBackendStatus(): BackendStatusState {
         setState({
           status: "offline",
           availableLayouts: [],
+          latencyMs: null,
           error:
             error instanceof Error
               ? error.message

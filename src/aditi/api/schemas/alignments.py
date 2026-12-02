@@ -126,3 +126,55 @@ class SequenceAlignmentResponse(AlignmentAPIModel):
             identity_percentage=result.identity_percentage,
             similarity_percentage=result.similarity_percentage,
         )
+
+
+class MSASequenceSchema(AlignmentAPIModel):
+    """API representation of one sequence in a multiple alignment."""
+
+    sequence_identity: UUID
+    sequence_name: str = Field(min_length=1)
+    residues: str = Field(min_length=1)
+    position_mapping: tuple[int | None, ...]
+    gap_count: int = Field(ge=0)
+
+
+class MultipleSequenceAlignmentResponse(AlignmentAPIModel):
+    """API representation of an imported multiple sequence alignment."""
+
+    aligned_sequences: tuple[MSASequenceSchema, ...]
+    sequence_count: int = Field(ge=2)
+    alignment_length: int = Field(ge=1)
+    consensus: str = Field(min_length=1)
+    conservation_scores: tuple[float, ...]
+    gap_count: int = Field(ge=0)
+
+    @classmethod
+    def from_alignment(
+        cls,
+        alignment,
+    ) -> MultipleSequenceAlignmentResponse:
+        """Convert an MSA domain object into an API response."""
+        if alignment is None:
+            raise TypeError(
+                "MSA response requires a MultipleSequenceAlignment."
+            )
+
+        aligned_sequences = tuple(
+            MSASequenceSchema(
+                sequence_identity=sequence.sequence_identity.value,
+                sequence_name=sequence.name or f"Sequence {index + 1}",
+                residues=sequence.residues,
+                position_mapping=sequence.position_mapping,
+                gap_count=sequence.gap_count,
+            )
+            for index, sequence in enumerate(alignment.aligned_sequences)
+        )
+
+        return cls(
+            aligned_sequences=aligned_sequences,
+            sequence_count=alignment.sequence_count,
+            alignment_length=alignment.alignment_length,
+            consensus=alignment.consensus,
+            conservation_scores=alignment.conservation_scores,
+            gap_count=alignment.gap_count,
+        )

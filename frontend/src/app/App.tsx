@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import type { DragEvent } from "react";
 
 import type {
   PathwaySceneNode,
@@ -6,15 +7,18 @@ import type {
 } from "../core/types";
 
 import { useBackendStatus } from "../shared/hooks";
+import { Button } from "../shared/ui/components";
 
 import {
   PathwayGraph,
   PathwayPropertiesPanel,
   PathwayExplorerPanel,
   SBMLImportPanel,
+  type SBMLImportPanelHandle,
 } from "../modules/pathways/components";
 
 import { AlignmentWorkspace } from "../modules/alignment/components";
+import { ProteinStructureWorkspace } from "../modules/structures/components";
 
 import "./App.css";
 
@@ -59,8 +63,27 @@ function App() {
   const [activeModule, setActiveModule] =
     useState<ModuleId>("pathways");
 
+  const [themeMode, setThemeMode] = useState<"light" | "dark">(() =>
+    localStorage.getItem("aditi-theme") === "dark" ? "dark" : "light",
+  );
+  const [densityMode, setDensityMode] = useState<"compact" | "comfortable">(
+    () =>
+      localStorage.getItem("aditi-density") === "comfortable"
+        ? "comfortable"
+        : "compact",
+  );
+  const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
+  const [commandQuery, setCommandQuery] = useState("");
+  const [activeCommandIndex, setActiveCommandIndex] = useState(0);
+  const [selectedResidue, setSelectedResidue] = useState<{
+    chainIdentifier: string;
+    residueNumber: number;
+  } | null>(null);
+  const [structureName, setStructureName] = useState<string | null>(null);
+
   const [pathwayScene, setPathwayScene] =
     useState<PathwaySceneResponse | null>(null);
+  const [pathwayName, setPathwayName] = useState<string | null>(null);
 
   const [selectedNodeIdentity, setSelectedNodeIdentity] =
     useState<string | null>(null);
@@ -71,13 +94,30 @@ function App() {
   const backend = useBackendStatus();
 
   useEffect(() => {
-    if (!isVisualizationFullscreen) {
-      return;
-    }
+    document.documentElement.dataset.theme = themeMode;
+    localStorage.setItem("aditi-theme", themeMode);
+  }, [themeMode]);
 
+  useEffect(() => {
+    document.documentElement.dataset.density = densityMode;
+    localStorage.setItem("aditi-density", densityMode);
+  }, [densityMode]);
+
+  useEffect(() => {
     function handleKeyDown(event: KeyboardEvent): void {
+      if (
+        (event.ctrlKey || event.metaKey) &&
+        event.key.toLowerCase() === "k"
+      ) {
+        event.preventDefault();
+        setIsCommandPaletteOpen(true);
+        setCommandQuery("");
+        setActiveCommandIndex(0);
+      }
+
       if (event.key === "Escape") {
         setIsVisualizationFullscreen(false);
+        setIsCommandPaletteOpen(false);
       }
     }
 
@@ -86,181 +126,255 @@ function App() {
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [isVisualizationFullscreen]);
+  }, []);
+
+  useEffect(() => {
+    function handleResidueSelection(event: Event): void {
+      const customEvent = event as CustomEvent<{
+        chainIdentifier: string;
+        residueNumber: number;
+      }>;
+      setSelectedResidue(customEvent.detail);
+    }
+
+    function handleResidueCleared(): void {
+      setSelectedResidue(null);
+    }
+
+    window.addEventListener(
+      "aditi:structure-residue-selected",
+      handleResidueSelection,
+    );
+    window.addEventListener(
+      "aditi:structure-residue-cleared",
+      handleResidueCleared,
+    );
+    return () => {
+      window.removeEventListener(
+        "aditi:structure-residue-selected",
+        handleResidueSelection,
+      );
+      window.removeEventListener(
+        "aditi:structure-residue-cleared",
+        handleResidueCleared,
+      );
+    };
+  }, []);
+
+  useEffect(() => {
+    function handleStructureLoaded(event: Event): void {
+      const customEvent = event as CustomEvent<{ label: string }>;
+      setStructureName(customEvent.detail.label);
+    }
+
+    window.addEventListener("aditi:structure-loaded", handleStructureLoaded);
+    return () =>
+      window.removeEventListener(
+        "aditi:structure-loaded",
+        handleStructureLoaded,
+      );
+  }, []);
 
   const selectedModule = modules.find(
     (module) => module.id === activeModule,
   )!;
+  const pageTitle =
+    activeModule === "pathways" && pathwayScene
+      ? pathwayName ?? pathwayScene.pathway_identity
+      : activeModule === "structure" && structureName
+        ? structureName
+        : selectedModule.name;
+  const commandItems = [
+    {
+      label: "Open Pathway Maps",
+      action: () => handleModuleChange("pathways"),
+    },
+    {
+      label: "Open Sequence Alignment",
+      action: () => handleModuleChange("alignment"),
+    },
+    {
+      label: "Open Protein Structure",
+      action: () => handleModuleChange("structure"),
+    },
+    {
+      label: `Switch to ${themeMode === "light" ? "dark" : "light"} theme`,
+      action: () =>
+        setThemeMode((current) => (current === "light" ? "dark" : "light")),
+    },
+    {
+      label: `Use ${densityMode === "compact" ? "comfortable" : "compact"} density`,
+      action: () =>
+        setDensityMode((current) =>
+          current === "compact" ? "comfortable" : "compact",
+        ),
+    },
+  ].filter((item) =>
+    item.label.toLowerCase().includes(commandQuery.trim().toLowerCase()),
+  );
+
+  useEffect(() => {
+    document.title = `${pageTitle} | ADITI`;
+  }, [pageTitle]);
 
   const statusInformation = {
     connecting: {
-      label: "CONNECTING",
+      label: "Connecting",
       title: "Connecting to Backend",
       description: "Checking local API",
-      color: "#d6ae68",
     },
     online: {
-      label: "BACKEND ONLINE",
+      label: "Backend online",
       title: "Backend Connected",
       description: "Aditi API is responding",
-      color: "#72b99c",
     },
     offline: {
-      label: "BACKEND OFFLINE",
+      label: "Backend offline",
       title: "Backend Unavailable",
       description: "Check the Python API server",
-      color: "#ab4d4d",
     },
   }[backend.status];
 
   function handleModuleChange(moduleId: ModuleId): void {
     setActiveModule(moduleId);
     setIsVisualizationFullscreen(false);
+    setIsCommandPaletteOpen(false);
   }
 
   function handlePathwayImported(
     scene: PathwaySceneResponse,
+    fileName: string,
   ): void {
     setPathwayScene(scene);
+    setPathwayName(fileName);
     setSelectedNodeIdentity(null);
   }
 
   return (
     <div
-      className={`application ${isVisualizationFullscreen
-          ? "visualization-fullscreen"
-          : ""
-        }`}
+      className={`application ${
+        densityMode === "comfortable" ? "density-comfortable" : ""
+      } ${isVisualizationFullscreen ? "visualization-fullscreen" : ""}`}
     >
-      <aside className="sidebar">
-        <div className="brand">
-          <div className="brand-symbol">A</div>
-
-          <div className="brand-content">
-            <span className="brand-name">ADITI</span>
-            <span className="brand-caption">
-              Biological Intelligence
-            </span>
-          </div>
+      <aside className="sidebar" aria-label="Workspace rail">
+        <div className="brand" role="img" aria-label="ADITI molecular mark">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M8 4c18 6 18 18 0 24M24 4C6 10 6 22 24 28" />
+            <path d="M11 8h10M8 14h16M8 20h16M11 26h10" />
+          </svg>
         </div>
 
-        <div className="sidebar-divider" />
-
-        <div className="navigation-heading">
-          WORKSPACES
-        </div>
-
-        <nav className="module-navigation">
+        <nav className="module-navigation" aria-label="Workspaces">
           {modules.map((module) => (
             <button
               key={module.id}
               type="button"
-              className={`module-button ${activeModule === module.id ? "active" : ""
-                }`}
+              className={`module-button ${
+                activeModule === module.id ? "active" : ""
+              }`}
               onClick={() => handleModuleChange(module.id)}
               aria-current={
                 activeModule === module.id ? "page" : undefined
               }
+              aria-label={module.name}
+              title={module.name}
             >
-              <span className="module-icon">{module.icon}</span>
-
-              <span className="module-labels">
-                <span className="module-name">
-                  {module.name}
-                </span>
-
-                <span className="module-subtitle">
-                  {module.subtitle}
-                </span>
+              <span className="module-icon" aria-hidden="true">
+                {module.icon}
               </span>
-
-              {activeModule === module.id && (
-                <span className="active-indicator" />
-              )}
             </button>
           ))}
         </nav>
-
-        <div className="sidebar-bottom">
-          <div className="system-status">
-            <span
-              className="status-indicator"
-              style={{
-                backgroundColor: statusInformation.color,
-                boxShadow: `0 0 9px ${statusInformation.color}55`,
-              }}
-            />
-
-            <div>
-              <span className="status-title">
-                {statusInformation.title}
-              </span>
-
-              <span className="status-description">
-                {statusInformation.description}
-              </span>
-            </div>
-          </div>
-
-          <div className="sidebar-footer">
-            ADITI <span>·</span> VERSION 0.1.0
-          </div>
-        </div>
       </aside>
 
       <main className="main-content">
         <header className="topbar">
-          <div className="breadcrumb">
-            <span>Workspace</span>
-            <span className="breadcrumb-separator">/</span>
-            <strong>{selectedModule.name}</strong>
-          </div>
+          <nav className="breadcrumb" aria-label="Breadcrumb">
+            <span className="brand-wordmark">ADITI</span>
+            <span className="breadcrumb-separator" aria-hidden="true">
+              /
+            </span>
+            <strong>{pageTitle}</strong>
+          </nav>
 
           <div className="topbar-right">
-            <div className="environment-label">
-              <span
-                className="environment-dot"
-                style={{
-                  backgroundColor: statusInformation.color,
-                  boxShadow: `0 0 9px ${statusInformation.color}55`,
-                }}
-              />
-
-              {statusInformation.label}
-            </div>
-
-            <div className="user-avatar">A</div>
+            <Button
+              type="button"
+              variant="ghost"
+              className="command-trigger"
+              aria-label="Open command palette"
+              aria-keyshortcuts="Control+k Meta+k"
+              title="Command palette · Ctrl+K"
+              onClick={() => {
+                setIsCommandPaletteOpen(true);
+                setCommandQuery("");
+                setActiveCommandIndex(0);
+              }}
+            >
+              <span aria-hidden="true">⌕</span>
+              <span className="command-trigger-label">Commands</span>
+              <kbd>Ctrl K</kbd>
+            </Button>
+            <Button
+              type="button"
+              variant="ghost"
+              className="density-toggle"
+              aria-label={`Switch to ${
+                densityMode === "compact" ? "comfortable" : "compact"
+              } density`}
+              aria-pressed={densityMode === "comfortable"}
+              title="Toggle interface density"
+              onClick={() =>
+                setDensityMode((current) =>
+                  current === "compact" ? "comfortable" : "compact",
+                )
+              }
+            >
+              {densityMode === "compact" ? "Compact" : "Comfortable"}
+            </Button>
+            <Button
+              type="button"
+              variant="ghost"
+              className="theme-toggle"
+              aria-label={`Switch to ${
+                themeMode === "light" ? "dark" : "light"
+              } theme`}
+              onClick={() =>
+                setThemeMode((current) =>
+                  current === "light" ? "dark" : "light",
+                )
+              }
+            >
+              <span aria-hidden="true">
+                {themeMode === "light" ? "◐" : "☼"}
+              </span>
+              <span className="theme-toggle-label">
+                {themeMode === "light" ? "Dark" : "Light"}
+              </span>
+            </Button>
           </div>
         </header>
 
-        <section className="workspace">
-          <div className="workspace-heading">
-            <div>
-              <div className="eyebrow">
-                ADITI / BIOLOGICAL WORKSPACE
-              </div>
-
-              <h1>{selectedModule.name}</h1>
-
-              <p className="workspace-description">
-                {selectedModule.description}
-              </p>
-            </div>
-
-            <div className="workspace-actions">
-              <span className="module-version">
-                MODULE 01
-              </span>
-            </div>
-          </div>
-
+        <section
+          className={`workspace ${
+            activeModule === "alignment"
+              ? "workspace--alignment"
+              : activeModule === "pathways"
+                ? "workspace--pathways"
+                : activeModule === "structure"
+                  ? "workspace--structure"
+                  : ""
+          }`}
+        >
           {activeModule === "pathways" && (
             <PathwayWorkspace
               availableLayouts={backend.availableLayouts}
               pathwayScene={pathwayScene}
+              pathwayName={pathwayName}
               selectedNodeIdentity={selectedNodeIdentity}
               onNodeSelect={setSelectedNodeIdentity}
               onPathwayImported={handlePathwayImported}
+              themeMode={themeMode}
               isFullscreen={isVisualizationFullscreen}
               onToggleFullscreen={() =>
                 setIsVisualizationFullscreen((current) => !current)
@@ -271,14 +385,113 @@ function App() {
           {activeModule === "alignment" && <AlignmentWorkspace />}
 
           {activeModule === "structure" && (
-            <ModulePlaceholder
-              title="Protein Structure"
-              description="The molecular structure workspace will be implemented as an independent biological module."
-              icon="⬡"
-            />
+            <ProteinStructureWorkspace />
           )}
         </section>
+
+        <footer className="status-bar" aria-label="Application status">
+          <span className={`status-state status-state--${backend.status}`}>
+            <span className="status-dot" aria-hidden="true" />
+            API {statusInformation.label.toLowerCase()}
+          </span>
+          <span>
+            Latency{" "}
+            <code>
+              {backend.latencyMs === null ? "—" : `${backend.latencyMs} ms`}
+            </code>
+          </span>
+          <span>
+            Selected{" "}
+            <code>
+              {selectedResidue
+                ? `${selectedResidue.chainIdentifier}:${selectedResidue.residueNumber}`
+                : "—"}
+            </code>
+          </span>
+          <span className="status-version">ADITI 0.1.0</span>
+        </footer>
       </main>
+
+      {isCommandPaletteOpen && (
+        <div
+          className="command-palette-backdrop"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) {
+              setIsCommandPaletteOpen(false);
+            }
+          }}
+        >
+          <section
+            className="command-palette"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="command-palette-title"
+          >
+            <h2 id="command-palette-title">Command palette</h2>
+            <label className="sr-only" htmlFor="command-search">
+              Search commands
+            </label>
+            <input
+              id="command-search"
+              autoFocus
+              value={commandQuery}
+              onChange={(event) => {
+                setCommandQuery(event.target.value);
+                setActiveCommandIndex(0);
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "ArrowDown" && commandItems.length) {
+                  event.preventDefault();
+                  setActiveCommandIndex((index) =>
+                    (index + 1) % commandItems.length,
+                  );
+                } else if (event.key === "ArrowUp" && commandItems.length) {
+                  event.preventDefault();
+                  setActiveCommandIndex((index) =>
+                    (index - 1 + commandItems.length) % commandItems.length,
+                  );
+                } else if (
+                  event.key === "Enter" &&
+                  commandItems[activeCommandIndex]
+                ) {
+                  event.preventDefault();
+                  commandItems[activeCommandIndex].action();
+                  setIsCommandPaletteOpen(false);
+                }
+              }}
+              placeholder="Search workspaces and settings"
+              type="search"
+            />
+            <div className="command-list">
+              {commandItems.length ? (
+                commandItems.map((item, index) => (
+                  <button
+                    type="button"
+                    key={item.label}
+                    className={`command-entry ${
+                      activeCommandIndex === index ? "active" : ""
+                    }`}
+                    onMouseEnter={() => setActiveCommandIndex(index)}
+                    onClick={() => {
+                      item.action();
+                      setIsCommandPaletteOpen(false);
+                    }}
+                  >
+                    {item.label}
+                    <span aria-hidden="true">↵</span>
+                  </button>
+                ))
+              ) : (
+                <p className="command-empty">No matching command.</p>
+              )}
+            </div>
+            <div className="command-palette-footer">
+              <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+              <span><kbd>Esc</kbd> Close</span>
+            </div>
+          </section>
+        </div>
+      )}
     </div>
   );
 }
@@ -286,9 +499,14 @@ function App() {
 interface PathwayWorkspaceProps {
   availableLayouts: string[];
   pathwayScene: PathwaySceneResponse | null;
+  pathwayName: string | null;
   selectedNodeIdentity: string | null;
   onNodeSelect: (identity: string | null) => void;
-  onPathwayImported: (scene: PathwaySceneResponse) => void;
+  onPathwayImported: (
+    scene: PathwaySceneResponse,
+    fileName: string,
+  ) => void;
+  themeMode: "light" | "dark";
   isFullscreen: boolean;
   onToggleFullscreen: () => void;
 }
@@ -296,14 +514,20 @@ interface PathwayWorkspaceProps {
 function PathwayWorkspace({
   availableLayouts,
   pathwayScene,
+  pathwayName,
   selectedNodeIdentity,
   onNodeSelect,
   onPathwayImported,
+  themeMode,
   isFullscreen,
   onToggleFullscreen,
 }: PathwayWorkspaceProps) {
   const [isExplorerOpen, setIsExplorerOpen] = useState(false);
-  const [isPropertiesOpen, setIsPropertiesOpen] = useState(false);
+  const [isPropertiesOpen, setIsPropertiesOpen] = useState(
+    () => window.innerWidth > 1024,
+  );
+  const [isCanvasDragOver, setIsCanvasDragOver] = useState(false);
+  const importPanelRef = useRef<SBMLImportPanelHandle>(null);
 
   const selectedNode: PathwaySceneNode | null =
     pathwayScene?.nodes.find(
@@ -313,100 +537,141 @@ function PathwayWorkspace({
   function handleNodeSelect(identity: string): void {
     onNodeSelect(identity);
     setIsPropertiesOpen(true);
+    if (window.innerWidth <= 1024) {
+      setIsExplorerOpen(false);
+    }
+  }
+
+  function handleGraphNodeSelect(identity: string | null): void {
+    onNodeSelect(identity);
+    if (identity) {
+      setIsPropertiesOpen(true);
+      if (window.innerWidth <= 1024) {
+        setIsExplorerOpen(false);
+      }
+    }
+  }
+
+  function handleExplorerToggle(): void {
+    const shouldOpen = !isExplorerOpen;
+    setIsExplorerOpen(shouldOpen);
+    if (shouldOpen && window.innerWidth <= 1024) {
+      setIsPropertiesOpen(false);
+    }
+  }
+
+  function handleInspectorToggle(): void {
+    const shouldOpen = !isPropertiesOpen;
+    setIsPropertiesOpen(shouldOpen);
+    if (shouldOpen && window.innerWidth <= 1024) {
+      setIsExplorerOpen(false);
+    }
+  }
+
+  function handleCanvasDragOver(event: DragEvent<HTMLDivElement>): void {
+    event.preventDefault();
+    if (event.dataTransfer.types.includes("Files")) {
+      setIsCanvasDragOver(true);
+    }
+  }
+
+  function handleCanvasDragLeave(event: DragEvent<HTMLDivElement>): void {
+    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+      setIsCanvasDragOver(false);
+    }
+  }
+
+  function handleCanvasDrop(event: DragEvent<HTMLDivElement>): void {
+    event.preventDefault();
+    setIsCanvasDragOver(false);
+    const file = event.dataTransfer.files[0];
+    if (file) {
+      importPanelRef.current?.selectDroppedFile(file);
+    }
   }
 
   return (
-    <>
-      <div className="pathway-workspace">
-        <div className="workspace-toolbar">
-          <div className="toolbar-left">
-            <span className="toolbar-label">
-              {isFullscreen
-                ? "ADITI / FULL-SCREEN VISUALIZATION"
-                : "VISUALIZATION CANVAS"}
-            </span>
+    <div
+      className={`pathway-workspace ${
+        pathwayScene ? "pathway-workspace--loaded" : "pathway-workspace--empty"
+      }`}
+    >
+      <SBMLImportPanel
+        ref={importPanelRef}
+        availableLayouts={availableLayouts}
+        onImported={onPathwayImported}
+      />
 
-            <span className="toolbar-divider" />
-
-            <span className="toolbar-context">
-              {pathwayScene
-                ? "Pathway visualization"
-                : "No pathway loaded"}
-            </span>
-          </div>
-
-          <div className="toolbar-right">
-            {pathwayScene && (
-              <>
-                <button
-                  type="button"
-                  className={`visualization-mode-button ${isExplorerOpen ? "panel-active" : ""
-                    }`}
-                  onClick={() =>
-                    setIsExplorerOpen((current) => !current)
-                  }
-                  aria-pressed={isExplorerOpen}
-                  title="Toggle pathway explorer"
-                >
-                  Explorer
-                </button>
-
-                <button
-                  type="button"
-                  className={`visualization-mode-button ${isPropertiesOpen ? "panel-active" : ""
-                    }`}
-                  onClick={() =>
-                    setIsPropertiesOpen((current) => !current)
-                  }
-                  aria-pressed={isPropertiesOpen}
-                  title="Toggle node properties"
-                >
-                  Properties
-                </button>
-              </>
-            )}
-
-            <span className="canvas-mode">2D GRAPH</span>
-
-            <button
-              type="button"
-              className="visualization-mode-button"
-              onClick={onToggleFullscreen}
-              aria-label={
-                isFullscreen
-                  ? "Exit full-screen visualization"
-                  : "Enter full-screen visualization"
-              }
-              title={
-                isFullscreen
-                  ? "Exit full screen (Esc)"
-                  : "Enter full screen"
-              }
-            >
-              {isFullscreen ? (
-                <>
-                  <span aria-hidden="true">↙</span>
-                  <span>Exit</span>
-                </>
-              ) : (
-                <>
-                  <span aria-hidden="true">⛶</span>
-                  <span>Expand</span>
-                </>
-              )}
-            </button>
-          </div>
-        </div>
-
+      <div
+        className={`pathway-results ${
+          pathwayScene && isPropertiesOpen
+            ? "pathway-results--inspector-open"
+            : ""
+        }`}
+      >
         <div className="visualization-canvas">
           <div className="canvas-grid" />
-
           {pathwayScene ? (
             <>
+              <div className="workspace-toolbar">
+                <div className="toolbar-left">
+                  <span className="toolbar-context">
+                    {pathwayName ?? pathwayScene.pathway_identity}
+                  </span>
+                  <span className="toolbar-divider" />
+                  <span className="toolbar-context">Pathway graph</span>
+                </div>
+
+                <div className="toolbar-right">
+                  <button
+                    type="button"
+                    className={`visualization-mode-button ${
+                      isExplorerOpen ? "panel-active" : ""
+                    }`}
+                    onClick={handleExplorerToggle}
+                    aria-pressed={isExplorerOpen}
+                    title="Toggle pathway explorer"
+                  >
+                    Explorer
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`visualization-mode-button ${
+                      isPropertiesOpen ? "panel-active" : ""
+                    }`}
+                    onClick={handleInspectorToggle}
+                    aria-pressed={isPropertiesOpen}
+                    title="Toggle node inspector"
+                  >
+                    Inspector
+                  </button>
+
+                  <button
+                    type="button"
+                    className="visualization-mode-button"
+                    onClick={onToggleFullscreen}
+                    aria-label={
+                      isFullscreen
+                        ? "Exit full-screen visualization"
+                        : "Enter full-screen visualization"
+                    }
+                    title={
+                      isFullscreen
+                        ? "Exit full screen (Esc)"
+                        : "Enter full screen"
+                    }
+                  >
+                    {isFullscreen ? "Exit" : "Expand"}
+                  </button>
+                </div>
+              </div>
+
               <PathwayGraph
                 scene={pathwayScene}
                 selectedNodeIdentity={selectedNodeIdentity}
-                onNodeSelect={onNodeSelect}
+                onNodeSelect={handleGraphNodeSelect}
+                themeMode={themeMode}
               />
 
               <PathwayExplorerPanel
@@ -416,145 +681,41 @@ function PathwayWorkspace({
                 isOpen={isExplorerOpen}
                 onClose={() => setIsExplorerOpen(false)}
               />
-
-              <PathwayPropertiesPanel
-                scene={pathwayScene}
-                selectedNode={selectedNode}
-                onNodeSelect={handleNodeSelect}
-                isOpen={isPropertiesOpen}
-                onClose={() => setIsPropertiesOpen(false)}
-              />
             </>
           ) : (
-            <div className="canvas-empty-state">
-              <div className="empty-state-symbol">
-                <svg
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  aria-hidden="true"
-                >
-                  <circle
-                    cx="32"
-                    cy="13"
-                    r="6"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                  />
-                  <circle
-                    cx="13"
-                    cy="48"
-                    r="6"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                  />
-                  <circle
-                    cx="51"
-                    cy="48"
-                    r="6"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                  />
-                  <path
-                    d="M29 19L16 42M35 19L48 42M19 48H45"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    strokeLinecap="round"
-                  />
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r="4"
-                    fill="currentColor"
-                  />
-                </svg>
-              </div>
-
-              <h2>Pathway canvas is ready</h2>
-
-              <p>
-                Import a biological pathway to begin exploring
-                its metabolites, reactions, and connections.
-              </p>
-
-              <span className="canvas-status">
-                AWAITING PATHWAY DATA
-              </span>
+            <div
+              className={`pathway-canvas-drop-target ${
+                isCanvasDragOver ? "is-drag-over" : ""
+              }`}
+              role="region"
+              aria-label="SBML file drop target"
+              onDragOver={handleCanvasDragOver}
+              onDragLeave={handleCanvasDragLeave}
+              onDrop={handleCanvasDrop}
+            >
+              <p>Drop an .xml or .sbml file to open a pathway.</p>
             </div>
           )}
-
-          <div className="canvas-coordinate">
-            CANVAS · 2D
-          </div>
         </div>
 
-        <div className="workspace-information">
-          <div className="information-item">
-            <span className="information-label">NODES</span>
-            <span className="information-value">
-              {pathwayScene?.nodes.length ?? "—"}
-            </span>
-          </div>
+        {pathwayScene && (
+          <PathwayPropertiesPanel
+            scene={pathwayScene}
+            selectedNode={selectedNode}
+            onNodeSelect={handleNodeSelect}
+            isOpen={isPropertiesOpen}
+            onClose={() => setIsPropertiesOpen(false)}
+          />
+        )}
+      </div>
 
-          <div className="information-item">
-            <span className="information-label">EDGES</span>
-            <span className="information-value">
-              {pathwayScene?.edges.length ?? "—"}
-            </span>
-          </div>
-
-          <div className="information-item">
-            <span className="information-label">
-              AVAILABLE LAYOUTS
-            </span>
-            <span className="information-value">
-              {availableLayouts.join(", ") || "Loading..."}
-            </span>
-          </div>
-
-          <div className="information-item">
-            <span className="information-label">
-              DATA SOURCE
-            </span>
-            <span className="information-value">
-              SBML / Backend API
-            </span>
-          </div>
+      {pathwayScene && (
+        <div className="workspace-information" aria-label="Pathway summary">
+          <span><code>{pathwayScene.nodes.length}</code> nodes</span>
+          <span aria-hidden="true">·</span>
+          <span><code>{pathwayScene.edges.length}</code> edges</span>
         </div>
-      </div>
-
-      <div className="pathway-import-section">
-        <SBMLImportPanel
-          availableLayouts={availableLayouts}
-          onImported={onPathwayImported}
-        />
-      </div>
-    </>
-  );
-}
-
-interface ModulePlaceholderProps {
-  title: string;
-  description: string;
-  icon: string;
-}
-
-function ModulePlaceholder({
-  title,
-  description,
-  icon,
-}: ModulePlaceholderProps) {
-  return (
-    <div className="module-placeholder">
-      <div className="placeholder-icon">{icon}</div>
-
-      <h2>{title}</h2>
-
-      <p>{description}</p>
-
-      <span className="placeholder-status">
-        MODULE FOUNDATION PENDING
-      </span>
+      )}
     </div>
   );
 }

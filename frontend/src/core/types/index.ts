@@ -15,6 +15,11 @@ export type {
 } from "./api";
 
 export type {
+  PDBSourceResponse,
+  ProteinStructureSummary,
+} from "./structure";
+
+export type {
   SequenceAlphabet,
   AlignmentType,
   AlignmentScoringMethod,
@@ -26,4 +31,11 @@ export type {
   AlignedSequence,
   AlignmentScore,
   SequenceAlignmentResponse,
+  MSAFormat,
+  MSAImportRequest,
+  MSASequence,
+  MultipleSequenceAlignmentResponse,
+  AlignmentStructureMappingRequest,
+  AlignmentStructureMappingEntry,
+  AlignmentStructureMappingResponse,
 } from "./alignment";

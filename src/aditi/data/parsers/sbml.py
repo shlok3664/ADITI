@@ -218,6 +218,20 @@ class SBMLParser:
             else "Unnamed pathway"
         )
 
+        list_of_compartments = self._find_child(
+            model,
+            "listOfCompartments",
+        )
+        known_compartments = {
+            compartment_id
+            for compartment in (
+                self._find_children(list_of_compartments, "compartment")
+                if list_of_compartments is not None
+                else ()
+            )
+            if (compartment_id := compartment.get("id"))
+        }
+
         list_of_species = self._find_child(
             model,
             "listOfSpecies",
@@ -247,6 +261,17 @@ class SBMLParser:
                 )
 
             metabolite_ids.add(species_id)
+
+            compartment_id = species.get("compartment")
+            if (
+                compartment_id
+                and known_compartments
+                and compartment_id not in known_compartments
+            ):
+                raise SBMLParseError(
+                    f"Species '{species_id}' references unknown "
+                    f"compartment '{compartment_id}'."
+                )
 
             species_name = species.get("name")
             name = (
@@ -357,10 +382,10 @@ class SBMLParser:
             allow_duplicates=True,
         )
 
-        if not reactants or not products:
+        if not reactants and not products:
             raise SBMLParseError(
                 f"Reaction '{reaction_id}' must contain at least "
-                "one reactant and one product."
+                "one reactant or one product."
             )
 
         return ParsedReaction(
@@ -401,6 +426,12 @@ class SBMLParser:
             participant_list,
             reference_name,
         ):
+            if self._find_child(reference, "stoichiometryMath") is not None:
+                raise SBMLParseError(
+                    f"Reaction '{reaction_id}' uses stoichiometryMath, "
+                    "which is not supported."
+                )
+
             species_id = self._required_attribute(
                 reference,
                 "species",
