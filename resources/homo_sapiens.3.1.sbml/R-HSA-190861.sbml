@@ -1,0 +1,2379 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:37 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_190861" metaid="metaid_0" name="Gap junction assembly">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">The assembly of gap junctions involves (1) synthesis of connexin polypeptides at endoplasmic reticulum membranes, (2) oligomerization into homomeric- and heteromeric gap junction connexons (hemi-channels), (3) passage through the Golgi stacks, (4) intracellular storage within Trans Golgi membranes, (5) trafficking along microtubules, (6) insertion of connexons into the plasma membrane, (7) lateral diffusion of connexons in the plasma membrane, (8) aggregation of individual gap junction channels into plaques, and (9) stabilization of peripheral microtubule plus-ends by binding to Cx43-based gap junctions (see Segretain and Falk, 2004.)</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Matthews</vCard:Family>
+                  <vCard:Given>Lisa</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Falk</vCard:Family>
+                  <vCard:Given></vCard:Given>
+                </vCard:N>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Segretain</vCard:Family>
+                  <vCard:Given>Dominique</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Gilleron</vCard:Family>
+                  <vCard:Given>Jerome</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2007-01-09T09:52:19Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190861" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0016264" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:15033576" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:8665925" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_876" metaid="metaid_2" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_20699" metaid="metaid_5" name="Golgi membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0000139" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_12045" metaid="metaid_7" name="endoplasmic reticulum membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005789" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_9" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_190626" metaid="metaid_11" name="endoplasmic reticulum-Golgi intermediate compartment" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005793" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_13949" metaid="metaid_17" name="Golgi-associated vesicle membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0030660" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_191070" metaid="metaid_1" name="Hemi-channels [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191070" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-191070" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-191070" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_191660" metaid="metaid_3" name="gap junction plaque [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (120xP17302). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191660" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-191660" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-191660" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_20699" constant="false" hasOnlySubstanceUnits="false" id="species_190649" metaid="metaid_4" name="GJA1 [Golgi membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190649" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190649" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190649" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_190647" metaid="metaid_6" name="Connexin 32 connexon [endoplasmic reticulum membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP08034). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190647" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190647" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9674646" metaid="metaid_8" name="GJB1 mRNA [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ensembl.org/id/ENST00000361726.6" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9674646" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_190626" constant="false" hasOnlySubstanceUnits="false" id="species_190641" metaid="metaid_10" name="Connexin 26 Connexon [endoplasmic reticulum-Golgi intermediate compartment]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP29033). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190641" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190641" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_194780" metaid="metaid_12" name="Docked Cx43-containing transport vesicles [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (13xP68366, 13x58189, 13xQ9BQE3, 13xQ9H4B7, 13x37565, 13xA6NNZ2, 13xQ71U36, 13xP68363, 13xQ9BUF5, 13xP68371, 13xQ13885, 13xQ6PEY2, 13xQ9BVA1, 13xQ9H853, 13xQ3ZCM7, 6xP17302, 13xP04350, 13xP0DPH8, 13xP0DPH7, 13xA6NHL2, 13xQ9NY65, 13xQ13509). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-194780" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68366" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58189" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQE3" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H4B7" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:37565" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NNZ2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q71U36" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68363" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BUF5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68371" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13885" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6PEY2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BVA1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H853" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q3ZCM7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04350" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH8" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NHL2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NY65" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13509" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_190599" metaid="metaid_13" name="Microtubule [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (13xP68366, 13x58189, 13xQ9BQE3, 13xQ9H4B7, 13x37565, 13xA6NNZ2, 13xQ71U36, 13xP68363, 13xQ9BUF5, 13xP68371, 13xQ13885, 13xQ6PEY2, 13xQ9BVA1, 13xQ9H853, 13xQ3ZCM7, 13xP04350, 13xP0DPH8, 13xP0DPH7, 13xA6NHL2, 13xQ9NY65, 13xQ13509). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190599" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68366" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58189" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQE3" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H4B7" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:37565" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NNZ2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q71U36" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68363" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BUF5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68371" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13885" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6PEY2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BVA1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H853" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q3ZCM7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04350" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH8" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NHL2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NY65" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13509" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-190599" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-190599" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_190656" metaid="metaid_14" name="GJB1 [endoplasmic reticulum membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190656" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190656" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190656" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_190703" metaid="metaid_15" name="Monomeric connexin protein [endoplasmic reticulum membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190703" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8N144" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95452" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q969M2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6PEY0" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95377" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P57773" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UKL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y6H8" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35212" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48165" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75712" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NTQ9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36382" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96KN9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5T442" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36383" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190703" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190703" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13949" constant="false" hasOnlySubstanceUnits="false" id="species_190583" metaid="metaid_16" name="Connexin 43 connexon in Golgi transport vesicle [Golgi-associated vesicle membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP17302). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190583" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190583" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190583" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_1629779" metaid="metaid_18" name="GJB2 [endoplasmic reticulum membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1629779" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_190626" constant="false" hasOnlySubstanceUnits="false" id="species_191080" metaid="metaid_19" name="Cx26/Cx32 [endoplasmic reticulum-Golgi intermediate compartment]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191080" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_190626" constant="false" hasOnlySubstanceUnits="false" id="species_190614" metaid="metaid_20" name="GJB2 [endoplasmic reticulum-Golgi intermediate compartment]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190614" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190614" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190614" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_112301" metaid="metaid_21" name="Connexon 26 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP29033). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-112301" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-112301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-112301" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13949" constant="false" hasOnlySubstanceUnits="false" id="species_190556" metaid="metaid_22" name="connexons in Golgi transport vesicle docked to microtubules [Golgi-associated vesicle membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (13xP68366, 13x58189, 13xQ9BQE3, 13xQ9H4B7, 13x37565, 13xA6NNZ2, 13xQ71U36, 13xP68363, 13xQ9BUF5, 13xP68371, 13xQ13885, 13xQ6PEY2, 13xQ9BVA1, 13xQ9H853, 6xP17302, 13xQ3ZCM7, 13xP04350, 13xP0DPH8, 13xP0DPH7, 13xA6NHL2, 13xQ9NY65, 13xQ13509). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190556" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68366" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58189" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQE3" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H4B7" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:37565" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NNZ2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q71U36" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68363" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BUF5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P68371" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13885" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6PEY2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BVA1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H853" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q3ZCM7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04350" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH8" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P0DPH7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A6NHL2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NY65" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13509" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190556" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190556" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190556" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190556" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190556" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_190626" constant="false" hasOnlySubstanceUnits="false" id="species_190632" metaid="metaid_23" name="Connexin 26:Connexin 32 connexon [endoplasmic reticulum-Golgi intermediate compartment]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (3xP08034, 3xP29033). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190632" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_190626" constant="false" hasOnlySubstanceUnits="false" id="species_190636" metaid="metaid_24" name="GJB1 [endoplasmic reticulum-Golgi intermediate compartment]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_24">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190636" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_191076" metaid="metaid_25" name="Cx26/Cx32 [endoplasmic reticulum membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_25">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191076" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08034" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29033" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_191068" metaid="metaid_26" name="Junctional channel [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (12xP17302). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_26">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191068" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-191068" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-191068" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_190654" metaid="metaid_27" name="GJA1 [endoplasmic reticulum membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_27">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190654" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190654" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190654" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_158053" metaid="metaid_28" name="Connexin 43  hemi-channel [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP17302). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_28">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-158053" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9857641" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-158053" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-158053" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_20699" constant="false" hasOnlySubstanceUnits="false" id="species_190652" metaid="metaid_29" name="Connexin 43 connexon [Golgi membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (6xP17302). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_29">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190652" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P17302" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-190652" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-190652" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_876" fast="false" id="reaction_190788" metaid="metaid_30" name="Formation of junctional channels" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Junctional channels are an assembly of two docked connexons on adjacent cells that permits direct communication of the cytoplasm in the two cells as shown below. Proteins associated with GJs such as catenins (Wu et al., 2003, Shaw et al., 2007) and L-CAM (Musil et al., 1990) might be required for connexon docking. Docking occurs through a tight interaction of the extracellular loops (Unger et al., 1999; Sosinsky and Nicholson, 2005). Intramolecular disulfide bridges between the two extracellular loops (E1 and E2) of connexin polypeptides are important for the correct three-dimensional structure of the extracellular loops (Foote et al., 1998)</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_30">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:51:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190788" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1850831" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190788" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12577316" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9490731" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2172261" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15925321" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10024245" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190788_input_191070" sboTerm="SBO:0000010" species="species_191070" stoichiometry="2" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190788_output_191068" sboTerm="SBO:0000011" species="species_191068" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_190520" metaid="metaid_31" name="Association of Golgi  transport vesicles with microtubules" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">One mechanism of transport of connexon-containing vesicles involves movement along microtubules (Segretain and Falk, 2004). Such a transport system has been described for similar secretory vesicles (Toomre et al., 1999). Direct microtubule-dependent transport of connexons to GJ-assembly sites has recently been reported as well (Shaw et al., 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_31">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T06:22:40Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190520" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12149451" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190520" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9841901" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17289573" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15033576" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190520_input_190583" sboTerm="SBO:0000010" species="species_190583" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_190520_input_190599" sboTerm="SBO:0000010" species="species_190599" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190520_output_190556" sboTerm="SBO:0000011" species="species_190556" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_190686" metaid="metaid_32" name="Transport of connexins to the Trans-Golgi Network (TGN)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Transport of connexins along the secretory pathway (including transit from the Golgi to the TGN where Cx43 is predicted to oligomerize) occurs in vesicular transport containers.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_32">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190686" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190686" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190686_input_190654" sboTerm="SBO:0000010" species="species_190654" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190686_output_190649" sboTerm="SBO:0000011" species="species_190649" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_190626" fast="false" id="reaction_190687" metaid="metaid_33" name="Connexin oligomerization in  ER-Golgi-Intermediate Compartment" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Oligomerization of connexins Cx32 and Cx26 has also been observed in the ER-Golgi-intermediate compartment (ERGIC) (Diez et al. 1999). Heteromeric connexons containing both Cx32 and Cx26 have been observed. For the sake of simplicity, the connexon here is described as containing equal numbers of Cx26 and Cx32 subunits, although the ratio may vary.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_33">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190687" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10646523" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190687" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10231375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190687_input_190614" sboTerm="SBO:0000010" species="species_190614" stoichiometry="3" />
+          <speciesReference constant="true" id="speciesreference_190687_input_190636" sboTerm="SBO:0000010" species="species_190636" stoichiometry="3" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190687_output_190632" sboTerm="SBO:0000011" species="species_190632" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_190681" metaid="metaid_34" name="Connexin oligomerization in endoplasmic reticulum membrane" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Studies using microsomes have revealed that oligomerization of connexins Cx26, Cx43, and Cx32 can occur after insertion of connexins in the ER membrane (Falk et al. 1997; Ahmad et al. 1999, Ahmad and Evans, 2002).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_34">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190681" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9184217" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190681" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005243" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10191254" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11985493" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190681_input_190656" sboTerm="SBO:0000010" species="species_190656" stoichiometry="6" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190681_output_190647" sboTerm="SBO:0000011" species="species_190647" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_190681_catalyst_190656" sboTerm="SBO:0000013" species="species_190656" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_451056" metaid="metaid_35" name="Microtubule-independent trafficking of connexons to the plasma membrane" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Connexons may also traffic using a microtubule-independent mechanism. A few studies suggest that rough ER membranes can directly transfer connexons to the plasma membrane (Martin et al. 2001; Bloom and Goldstein 1998). Other cytoskeletal components, such as actin filaments, might be involved in the delivery of connexons to gap junction plaques (Thomas et al. 2001; Gilleron et al. 2006).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_35">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-12-28T19:46:49Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-451056" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11719551" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-451056" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16823880" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9508761" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12064594" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_451056_input_190641" sboTerm="SBO:0000010" species="species_190641" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_451056_output_112301" sboTerm="SBO:0000011" species="species_112301" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_191737" metaid="metaid_36" name="Docking of connexons into junctional, double-membrane spanning channels" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Docking of Cx43 at the plasma membrane may involve ZO-1 as well as alpha- and beta-catenin (Shaw et al., 2007). The role of ZO-1 in regulating gap junction biology is unclear. Recent results indicate a role for ZO-1 in regulating gap junction plaque size (Hunter et al., 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_36">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-23T00:27:49Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191737" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191737" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16195341" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17289573" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_191737_input_190556" sboTerm="SBO:0000010" species="species_190556" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_191737_output_194780" sboTerm="SBO:0000011" species="species_194780" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_190877" metaid="metaid_37" name="Insertion of connexons into the plasma membrane resulting in the formation of hemi-channels" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Insertion of a connexon into the cell membrane results in the formation of a hemi-channel. This channel permits direct exchanges between cell cytoplasm and extracellular matrix (Figure 3). Freeze-fracture electron microscopy studies have revealed that cytoplasmic vesicles can fuse with the plasma membrane to permit connexon insertion (Shivers and Bowman 1985). Hemi-channels appear to play a role in isosmotic cell volume regulation (Quist et al., 2000), in apoptosis regulation (Contreras et al. 2002; John et al. 1999), and in the differentiation of different cell types (Boucher and Bennett 2003). Individual connexons have been observed dispersed around gap junction plaques. This observation suggests that there is a pool of connexons dispersed in the plasma membrane which can migrate to gap junction plaques (Benedetti et al. 2000; Hulser et al. 1997; Lauf et al. 2002; Gaietta et al. 2002).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_37">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:52:19Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190877" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190877" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10704454" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1680869" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3999183" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11964472" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12149451" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11756680" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9867835" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9194487" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12692906" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15033576" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11001494" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190877_input_194780" sboTerm="SBO:0000010" species="species_194780" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190877_output_190599" sboTerm="SBO:0000011" species="species_190599" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_190877_output_158053" sboTerm="SBO:0000011" species="species_158053" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_190782" metaid="metaid_38" name="Budding of connexon-containing transport vesicles from the Golgi" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Connexon-containing transport vesicles have been shown to emanate from the Golgi and deliver connexons to the plasma membrane (Lauf et al., 2002).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_38">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:51:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190782" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12149451" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190782" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190782_input_190652" sboTerm="SBO:0000010" species="species_190652" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190782_output_190583" sboTerm="SBO:0000011" species="species_190583" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_20699" fast="false" id="reaction_190662" metaid="metaid_39" name="Connexin oligomerization in Trans-Golgi Network (TGN)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">A study using cultured cells demonstrated connexon oligomerization from Cx43 subunits inside the Trans-Golgi Network after exit from the ER (Musil and Goodenough 1993).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_39">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190662" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190662" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7691412" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190662_input_190649" sboTerm="SBO:0000010" species="species_190649" stoichiometry="6" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190662_output_190652" sboTerm="SBO:0000011" species="species_190652" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_190790" metaid="metaid_40" name="Assembly of gap junction plaques" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Once transported to the plasma membrane, junctional channels aggregate into clusters forming gap junction plaques that may contain a few to many thousands of individual channels and that vary in size from a few square nanometers to many square micrometers (Bruzzone et al. 1996; Falk 2000; Severs et al. 2001). Gap junction plaques are involved in numerous processes including growth and differentiation (Loewenstein and Rose 1992), pathological cell proliferation (Roger et al. 2004; Segretain et al. 2003) and spermatogenesis (Juneja et al. 1999; Plum et al. 2000). The physiological importance of gap junction plaques is underscored by the diverse pathologies associated with connexin gene mutations (De Maio et al. 2002). An arbitrary number (10) of channels is shown as aggregating in this reaction but the actual number may be hundreds to thousands.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_40">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:51:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190790" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17200141" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190790" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:14639657" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10208994" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11180622" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11058097" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10996788" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8665925" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:14743507" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12012322" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1623203" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190790_input_191068" sboTerm="SBO:0000010" species="species_191068" stoichiometry="10" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190790_output_191660" sboTerm="SBO:0000011" species="species_191660" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_190698" metaid="metaid_41" name="Transport of connexins to the ER-Golgi intermediate compartment" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Transport of connexins along the secretory pathway (including transit from the ER to the ERGIC where Cx32 is predicted to oligomerize) occurs in vesicular transport containers.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_41">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190698" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190698" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190698_input_191076" sboTerm="SBO:0000010" species="species_191076" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190698_output_191080" sboTerm="SBO:0000011" species="species_191080" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_190682" metaid="metaid_42" name="Connexin synthesis (generic)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Connexins (Cxs) are encoded by a large gene family predicted to include at least 20 isoforms in humans. Most mammalian Cx genes consist of two exons. The first consists of untranslated sequence, and the second contains the entire coding sequence. Exceptionally, Cx36 and Cx45 contain 3 exons and 2 introns and the third exon contains the coding sequence (Belluardo et al. 1999 ; Jacob and Beyer 2001). Connexins have been divided in two major subgroups, alpha and beta, according to their amino acid sequence similarity (see Bruzzone et al., 2001; Willecke et al., 2002). Alternative names and additional subgroups have been suggested as well. Cx are synthesized by ribosomes in the endoplasmic reticulum (ER) membrane. All Cx proteins contain four trans-membrane domains (TM1 to TM4), two extracellular loops (E1 and E2) and one cytoplasmic loop. The amino- and carboxyl termini are located in the cytosol (reviewed in Segretain and Falk, 2004). After targeting to the ER, connexins are checked by a quality control system to prevent misfolded forms from progressing through the secretory pathway. Aberrant proteins are removed by endoplasmic-reticulum-associated degradation (ERAD).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_42">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190682" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7929580" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10191254" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190682" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11737941" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15033576" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11242539" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10462698" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12108537" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190682_output_190703" sboTerm="SBO:0000011" species="species_190703" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_1629787" metaid="metaid_43" name="Synthesis of Cx26" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Cx proteins are cotranslationally inserted into ER membranes in an SRP (signal recognition particle)-dependent process (Falk et al., 1994). Cx26 has also been reported to insert post-translationally into the ER membrane (Zhang et al., 1996; Ahmad et al., 1999 ; Ahmad and Evans, 2002).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_43">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-10-03T15:03:42Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2024-08-06T10:20:31Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1629787" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1629787" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7929580" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10191254" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11985493" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8868474" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_1629787_output_1629779" sboTerm="SBO:0000011" species="species_1629779" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_190693" metaid="metaid_44" name="Synthesis of GJB1 (Cx32)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Cx proteins are cotranslationally inserted into ER membranes in an SRP (signal recognition particle)-dependent process (Falk et al., 1994).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_44">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-09T09:41:03Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190693" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7929580" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-190693" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_190693_input_9674646" sboTerm="SBO:0000010" species="species_9674646" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_190693_output_190656" sboTerm="SBO:0000011" species="species_190656" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_191072" metaid="metaid_45" name="Synthesis of Cx43" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Cx proteins are cotranslationally inserted into ER membranes in an SRP (signal recognition particle)-dependent process (Falk et al., 1994). It has been observed, however, that the oligomerization of Cx43 into connexons does not occur before the Trans-Golgi network (Musil and Goodenough, 1993; Koval, 2006).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_45">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Falk</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Segretain</vCard:Family>
+                      <vCard:Given>Dominique</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gilleron</vCard:Family>
+                      <vCard:Given>Jerome</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Faculte de Medecine, Universite de Paris V Rene Descartes</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-15T04:36:42Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-01-03T09:23:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191072" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15536180" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-191072" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7929580" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16490353" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7691412" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_191072_output_190654" sboTerm="SBO:0000011" species="species_190654" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

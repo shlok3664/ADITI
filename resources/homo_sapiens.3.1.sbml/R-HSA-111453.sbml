@@ -1,0 +1,931 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:24 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_111453" metaid="metaid_0" name="BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Bcl-2 interacts with tBid (Yi et al. 2003), BIM (Puthalakath et al. 1999), PUMA (Nakano and Vousden 2001), NOXA (Oda et al. 2000), BAD (Yang et al. 2005), BMF (Puthalakath et al. 2001), resulting in inactivation of BCL2. Binding of BCL2 to tBID inhibits BID-induced cytochrome C release and apoptosis (Yi et al. 2003). BH3 only proteins associate with and inactivate anti-apoptotic BCL-XL.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Hardwick</vCard:Family>
+                  <vCard:Given></vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Johns Hopkins University</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Tsujimoto</vCard:Family>
+                  <vCard:Given>Yoshihide</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Osaka University Medical School</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2004-08-09T16:10:09Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-111453" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:2001244" />
+            </rdf:Bag>
+          </bqbiol:is>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_17906" metaid="metaid_2" name="mitochondrial outer membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005741" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_4" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_7660" metaid="metaid_8" name="nucleoplasm" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005654" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_508157" metaid="metaid_1" name="Bcl-2 interacting BH-3 only proteins [mitochondrial outer membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508157" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O43521" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92934" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13794" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96LC9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BXH1" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-508157" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-508157" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9692432" metaid="metaid_3" name="BCL2 antagonists [cytosol]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9692432" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8319" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8318" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8320" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_9692353" metaid="metaid_5" name="BCL2:BCL2 antagonists [mitochondrial outer membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (8319, P10415, 8318, 8320). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9692353" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8319" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10415" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8318" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:8320" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9692353" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-9692353" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_50757" metaid="metaid_6" name="BCL2 [mitochondrial outer membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10415" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-50757" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-50757" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-50757" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_6790035" metaid="metaid_7" name="BCL2 gene, BCL2L1 gene [nucleoplasm]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6790035" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ensembl.org/id/ENSG00000171552" />
+                  <rdf:li rdf:resource="https://www.ensembl.org/id/ENSG00000171791" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_114266" metaid="metaid_9" name="MYS-BID(61-195) [mitochondrial outer membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P55957" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-114266" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasVersion>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/mod/terms?obo_id=MOD:00438" />
+                </rdf:Bag>
+              </bqbiol:hasVersion>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-114266" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-114266" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_114236" metaid="metaid_10" name="BCL2L1 [mitochondrial outer membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q07817" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-114236" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-114236" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_114339" metaid="metaid_11" name="tBID:BCL-2 [mitochondrial outer membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P10415, P55957). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-114339" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10415" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P55957" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-114339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-114339" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_508158" metaid="metaid_12" name="Bcl2:BH3-only protein complex [mitochondrial outer membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O43521, Q92934, P10415, Q13794, Q96LC9, Q9BXH1). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508158" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O43521" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92934" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10415" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13794" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96LC9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BXH1" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-508158" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-508158" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-508158" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-508158" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-508158" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-508158" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_508159" metaid="metaid_13" name="Bcl-XL:BH3-only protein complex [mitochondrial outer membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q07817, O43521, Q92934, P55957, Q13794, Q9BXH1). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508159" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q07817" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O43521" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92934" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P55957" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13794" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BXH1" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-508159" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-508159" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_508161" metaid="metaid_14" name="Bcl-XL interacting BH3-only proteins [mitochondrial outer membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508161" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O43521" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92934" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P55957" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13794" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BXH1" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-508161" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-508161" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_1112525" metaid="metaid_15" name="p-Y705-STAT3 dimer [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP40763). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1112525" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P40763" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-1112525" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-1112525" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17906" constant="false" hasOnlySubstanceUnits="false" id="species_879209" metaid="metaid_16" name="Bcl-2/Bcl-X(L) [mitochondrial outer membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-879209" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q07817" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10415" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-114236" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-879209" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-50757" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_17906" fast="false" id="reaction_6790025" metaid="metaid_17" name="Expression of BCL2, BCL2L1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Signal transducer and activator of transcription 3 (STAT3) is a key regulator of gene expression in response to signaling of many cytokines including interleukin-6 (IL6), Oncostatin M, and leukemia inhibitory factor. Using microarray techniques, hundreds of genes have been reported as potential STAT3 target genes (Dauer et al. 2005, Hsieh et al. 2005). Some of these genes have been proven to be direct STAT3 targets using genome-wide chromatin immunoprecipitation screening (Snyder et al. 2008, Carpenter and Lo 2014), including the mitochondrial outer membrane protein genes Apoptosis regulator BCL2 (Bhattacharya et al. 2005) and Bcl-2-like protein 1 (BCL2L1, Bcl-XL) (Catlett-Falcone et al. 1999).Severe acute respiratory syndrome coronavirus type 1 (SARS-CoV-1) E protein was reported to induce apoptosis by sequestering anti-apoptotic BCL2L1 to membranes of the endoplasmic reticulum (ER) and Golgi, where viral E protein is located (Yang Y et al. 2005). Similar findings were reported for SARS-CoV-1 7a (Tan YX et al. 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jupe</vCard:Family>
+                      <vCard:Given>Steve</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jupe</vCard:Family>
+                      <vCard:Given>Steve</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-08-06T13:20:56Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-07-01T07:08:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6790025" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24743777" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16048438" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10023775" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6790025" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16081048" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15735721" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18065416" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16048439" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17428862" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_6790025_input_6790035" sboTerm="SBO:0000010" species="species_6790035" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_6790025_output_879209" sboTerm="SBO:0000011" species="species_879209" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_6790025_positiveregulator_1112525" sboTerm="SBO:0000459" species="species_1112525">
+            <notes>
+              <p xmlns="http://www.w3.org/1999/xhtml">This describes an Event/CatalystActivity that is positively regulated by the Regulator (e.g., allosteric activation)</p>
+            </notes>
+          </modifierSpeciesReference>
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_17906" fast="false" id="reaction_9692376" metaid="metaid_18" name="BCL2 binds BCL2 antagonists" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Apoptosis is governed by two pathways that ultimately lead to cell death. The extrinsic pathway is activated in response to external signalling proteins and is tightly regulated by the Bcl-2 superfamily of proteins. For a cell in its resting state, BCL family members, acting as suppressors, bind to effectors and activators of apoptosis to suppress their activity. One of the hallmarks of cancer is to evade apoptosis. Changes in the anti-apoptotic protein BCL2 is a hallmark of B-cell lymphoma. BCL2 antagonists are used for B-cell lymphomas and acute leukemias (McBride et al. 2019, Adams et al. 2019, Merino et al. 2018).The first synthetic BH-3 mimetic was ABT-737, a small-molecule that binds with high affinity to BCL-2 family members and was shown to induce apoptosis in some lymphoma cell lines (Paoluzzi et al. 2008, Volger et al. 2008). However, ABT-737 shows poor bioavailability. Navitoclax (ABT-263) is a BH3 mimetic which antagonises the action of Bcl-2 family proteins. It is a re-engineered drug from ABT-737 and shows much higher bioavailability than ABT-737 (Bruncko et al. 2007). Navitoclax induces complete tumour regression in xenograft models of small-cell lung cancer and acute lymphoblastic leukemia (Tse et al. 2008). Venetoclax (ABT-199) is a BH3 mimetic that selectively targets BCL2 and is the only BCL2 antagonist approved for patients with chronic lymphocytic leukemia (CLL) and acute myeloid leukemia (AML) (Souers et al. 2013). Unlike its predecessors, venetoclax is highly selective for BCL2 (Pan et al. 2014).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-06-22T07:12:15Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-25T02:45:29Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9692376" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23291630" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18451170" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17256834" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18309326" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18591385" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24346116" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9692376" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30972300" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30671383" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30537511" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9692376_input_9692432" sboTerm="SBO:0000010" species="species_9692432" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9692376_input_50757" sboTerm="SBO:0000010" species="species_50757" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9692376_output_9692353" sboTerm="SBO:0000011" species="species_9692353" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_17906" fast="false" id="reaction_114352" metaid="metaid_19" name="Sequestration of tBID by BCL-2" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">BCL2 binds tBID and inhibits BID-induced cytochrome C release and apoptosis (Yi et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Hardwick</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Johns Hopkins University</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Tsujimoto</vCard:Family>
+                      <vCard:Given>Yoshihide</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Osaka University Medical School</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-09T16:10:09Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-114352" />
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0043066" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12624108" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-114352" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0043066" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_114352_input_114266" sboTerm="SBO:0000010" species="species_114266" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_114352_input_50757" sboTerm="SBO:0000010" species="species_50757" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_114352_output_114339" sboTerm="SBO:0000011" species="species_114339" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_17906" fast="false" id="reaction_508162" metaid="metaid_20" name="BH3 only proteins associate with and inactivate anti-apoptotic BCL-XL" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">BH3-only proteins (tBid, BIM, PUMA, BAD, NOXA) associate with and inactivate anti-apoptotic protein Bcl-XL( Yi et al., 2003; Puthalakath et al., 1999; Nakano and Vousden, 2001; Wang et al., 1999; Oda et al., 2000). The interactions of NOXA with Bcl-XL are inferred from experiments performed in mice (Oda et al., 2000).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2010-02-10T20:02:18Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2010-02-08T16:09:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508162" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12624108" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10198631" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11463392" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10195903" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10807576" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508162" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_508162_input_114236" sboTerm="SBO:0000010" species="species_114236" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_508162_input_508161" sboTerm="SBO:0000010" species="species_508161" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_508162_output_508159" sboTerm="SBO:0000011" species="species_508159" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_17906" fast="false" id="reaction_508163" metaid="metaid_21" name="BH3-only proteins associate with and inactivate anti-apoptotic BCL-2" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Bcl-2 interacts with tBid (Yi et al. 2003), BIM (Puthalakath et al. 1999), PUMA (Nakano and Vousden 2001), NOXA (Oda et al. 2000), BAD (Yang et al. 2005), BMF (Puthalakath et al. 2001), resulting in inactivation of BCL2.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2010-02-10T20:02:18Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2010-02-04T16:48:53Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508163" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12624108" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10198631" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11463392" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10807576" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7834748" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11546872" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-508163" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_508163_input_508157" sboTerm="SBO:0000010" species="species_508157" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_508163_input_50757" sboTerm="SBO:0000010" species="species_50757" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_508163_output_508158" sboTerm="SBO:0000011" species="species_508158" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

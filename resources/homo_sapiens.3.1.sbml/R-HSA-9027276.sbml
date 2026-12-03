@@ -1,0 +1,1155 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:35 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_9027276" metaid="metaid_0" name="Erythropoietin activates Phosphoinositide-3-kinase (PI3K)">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">PI3K can bind the activated EPO receptor (EPOR) by three different mechanisms: direct binding to phospho-Y479 of the EPOR, indirect binding via phosphorylated IRS2 bound to the EPOR, and indirect binding via phosphorylated GAB1 bound to the EPOR (Bouscary et al. 2003, Schmidt et al. 2004, reviewed in Kuhrt and Wojchowski 2015). PI3K phosphorylates phosphatidylinositol 4,5-bisphosphate to yield phosphatidylinositol 3,4,5-trisphosphate which recruits AKT1 to the membrane.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>May</vCard:Family>
+                  <vCard:Given>Bruce</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>CSHL</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>May</vCard:Family>
+                  <vCard:Given>Bruce</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>CSHL</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2017-10-29T02:45:44Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027276" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0051897" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:15149544" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:25887776" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_876" metaid="metaid_2" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_9" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_179856" metaid="metaid_1" name="PI(4,5)P2 [plasma membrane]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58456" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-179856" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027263" metaid="metaid_3" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:IRS2:PI3K [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q8WYR1, O00329, P48736, P42336, 2xO60674, 2xP07948, 2xP19235, 2xQ9Y4H2, P42338, P01588, 3xP27986). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027263" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8WYR1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00329" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48736" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42338" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P27986" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9027263" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027263" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027238" metaid="metaid_4" name="PI3K bound to EPOR [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027238" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8WYR1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00329" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48736" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13480" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42338" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P27986" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9027234" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027242" metaid="metaid_5" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:p-Y-IRS2 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xO60674, 2xP07948, 2xP19235, 2xQ9Y4H2, P01588). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027242" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9027242" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027242" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9006301" metaid="metaid_6" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:IRS2 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xO60674, 2xP07948, 2xP19235, 2xQ9Y4H2, P01588). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9006301" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9006301" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9006301" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9006303" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9012639" metaid="metaid_7" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:p-Y-IRS2:PI3K [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q8WYR1, O00329, P48736, P42336, 2xO60674, 2xP07948, 2xP19235, 2xQ9Y4H2, P01588, P42338, 3xP27986). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15149544" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11598010" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9334184" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9012639" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8WYR1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00329" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48736" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42338" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P27986" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9012639" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9012639" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_179795" metaid="metaid_8" name="GAB1 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13480" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-179795" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-179795" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-179795" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027235" metaid="metaid_10" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:IRS2:p-Y-GAB1 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xO60674, 2xP07948, Q13480, 2xP19235, 2xQ9Y4H2, P01588). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027235" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13480" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027235" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9027235" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_179838" metaid="metaid_11" name="PI(3,4,5)P3 [plasma membrane]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57836" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-179838" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_113592" metaid="metaid_12" name="ATP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-113592" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027237" metaid="metaid_13" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:IRS2:GAB1 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xO60674, 2xP07948, Q13480, 2xP19235, 2xQ9Y4H2, P01588). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027237" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13480" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027237" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027237" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027237" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027237" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027237" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027237" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9027234" metaid="metaid_14" name="EPO:p-8Y-EPOR:p-12Y-JAK2:LYN:IRS2:p-Y-GAB1:PI3K [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q8WYR1, O00329, P48736, P42336, 2xO60674, 2xP07948, Q13480, 2xP19235, 2xQ9Y4H2, P42338, P01588, 3xP27986). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027234" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8WYR1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00329" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48736" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60674" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13480" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19235" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y4H2" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42338" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01588" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P27986" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9027234" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9027234" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_29370" metaid="metaid_15" name="ADP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:456216" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-29370" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9012640" metaid="metaid_16" name="PI3K alpha, gamma [cytosol]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9012640" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8WYR1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00329" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P48736" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P42338" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P27986" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-9012640" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-74693" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-1806236" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9027272" metaid="metaid_17" name="EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 phosphorylates IRS2" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">IRS2 is constitutively associated with EPOR and is phosphorylated on tyrosine residues in response to EPO (Verdier et al. 1997, Bouscary et al. 2003). The phosphorylated IRS2 serves as a docking site for downstream signaling proteins, notably phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) (Bouscary et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-21T05:37:59Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027272" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9334184" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027272" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004713" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9027272_input_113592" sboTerm="SBO:0000010" species="species_113592" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027272_input_9006301" sboTerm="SBO:0000010" species="species_9006301" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9027272_output_9027242" sboTerm="SBO:0000011" species="species_9027242" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027272_output_29370" sboTerm="SBO:0000011" species="species_29370" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_9027272_catalyst_9006301" sboTerm="SBO:0000013" species="species_9006301" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9027280" metaid="metaid_18" name="EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds PI3K" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) can directly bind phosphotyrosine-479 in the cytosolic domain of EPOR (Kubota et al. 2001, Bouscary et al. 2003, and inferred from mouse homologs).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T02:45:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027280" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11598010" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027280" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9027280_input_9012640" sboTerm="SBO:0000010" species="species_9012640" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027280_input_9006301" sboTerm="SBO:0000010" species="species_9006301" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9027280_output_9027263" sboTerm="SBO:0000011" species="species_9027263" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9027281" metaid="metaid_19" name="EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds GAB1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">GAB1 binds directly to phosphotyrosines 344 and 402 of the EPOR (Bouscary et al. 2003, Montoye et al. 2005). GAB1 can also indirectly bind the EPOR via SHC1 or GRB2. GAB2 is absent from human erythroid progenitors but present in mouse erythroid progenitors (Wickrema et al. 1999).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T02:45:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027281" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15644415" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10455108" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027281" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9027281_input_179795" sboTerm="SBO:0000010" species="species_179795" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027281_input_9006301" sboTerm="SBO:0000010" species="species_9006301" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9027281_output_9027237" sboTerm="SBO:0000011" species="species_9027237" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9027275" metaid="metaid_20" name="EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:phospho-GAB1 binds PI3K" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Phosphorylated GAB1 in a complex with EPOR binds the p85 subunit of phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) (Lecoq-Lafon et al. 1999, Wickrema et al. 1999, Bouscary et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T02:45:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027275" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10455108" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10194437" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027275" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9027275_input_9027235" sboTerm="SBO:0000010" species="species_9027235" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027275_input_9012640" sboTerm="SBO:0000010" species="species_9012640" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9027275_output_9027234" sboTerm="SBO:0000011" species="species_9027234" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9027273" metaid="metaid_21" name="JAK2 phosphorylates GAB1 in EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:GAB1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Phosphorylated JAK2 in a complex with EPOR and GAB1 phosphorylates GAB1 on unknown tyrosine residues (Lecoq-Lafon et al. 1999, Wickrema et al. 1999, Bouscary et al. 2003, Fukumoto et al. 2009). Phosphorylated GAB1 serves as a scaffold for binding downstream signaling molecules including phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) (Bouscary et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T09:26:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-10-29T02:45:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027273" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10455108" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10194437" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19665053" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9027273" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004713" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9027273_input_113592" sboTerm="SBO:0000010" species="species_113592" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027273_input_9027237" sboTerm="SBO:0000010" species="species_9027237" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9027273_output_9027235" sboTerm="SBO:0000011" species="species_9027235" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9027273_output_29370" sboTerm="SBO:0000011" species="species_29370" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_9027273_catalyst_9027237" sboTerm="SBO:0000013" species="species_9027237" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9021627" metaid="metaid_22" name="EPOR-associated PI3K phosphorylates PIP2 to PIP3" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) associated with EPOR phosphorylates phosphatidylinositol 4,5-bisphosphate to yield phosphatidyl 3,4,5-trisphosphate (Kubota et al. 2001, Schmidt et al. 2004). PI3K binds the phosphorylated EPOR directly or indirectly via phosphorylated IRS2 or phosphorylated GAB1 (Bouscary et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-09-19T09:38:50Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T11:51:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-08-30T16:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9021627" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11598010" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15149544" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9021627" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0046934" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:2.7.1.153" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9021627_input_179856" sboTerm="SBO:0000010" species="species_179856" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9021627_input_113592" sboTerm="SBO:0000010" species="species_113592" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9021627_output_179838" sboTerm="SBO:0000011" species="species_179838" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9021627_output_29370" sboTerm="SBO:0000011" species="species_29370" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_9021627_catalyst_9027238" sboTerm="SBO:0000013" species="species_9027238" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9012657" metaid="metaid_23" name="EPO:phospho-EPOR:phospho-JAK2:LYN:phospho-IRS2 binds PI3K" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Phosphatidylinositol 4,5-bisphosphate 3-kinase (PI3K) binds phosphorylated IRS2 associated with the phosphorylated EPOR (Bouscary et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>May</vCard:Family>
+                      <vCard:Given>Bruce</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>CSHL</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-07-17T00:57:12Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2017-06-17T00:22:48Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9012657" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11598010" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12506011" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9012657" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9012657_input_9027242" sboTerm="SBO:0000010" species="species_9027242" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9012657_input_9012640" sboTerm="SBO:0000010" species="species_9012640" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9012657_output_9012639" sboTerm="SBO:0000011" species="species_9012639" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

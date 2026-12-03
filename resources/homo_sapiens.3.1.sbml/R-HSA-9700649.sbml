@@ -1,0 +1,1019 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:34 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_9700649" metaid="metaid_0" name="Drug resistance of ALK mutants">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Aberrant ALK activity arises through fusions, point mutations, overexpression or amplifications and has been shown to be an oncogenic driver in a number of cancers including anaplastic large cell lymphoma (ALCL), non-small cell lung cancer (NSCLC), inflammatory myofibroblastic tumors (IMTs) neuroblastomas and more (reviewed in Della Corte et al, 2018; Lin et al, 2017). As a result, ALK is a promising therapeutic target for inhibition with tyrosine kinase inhibitors. Crizotinib, ceritinib, brigatinib, alectinib and lorlatinib are all approved for the treatment of ALK-driven cancers, however resistance commonly develops either as a result of accumulating secondary mutations, or through activation of bypass pathways that remove the dependence on ALK signaling (reviewed in Della Corte et al, 2017; Roskoski, 2013; Lin et al, 2017).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Rothfels</vCard:Family>
+                  <vCard:Given>Karen</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Rothfels</vCard:Family>
+                  <vCard:Given>Karen</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2020-09-15T22:25:53Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2023-10-11T17:40:25Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700649" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:29455642" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:28122866" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:23201355" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_2" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_876" metaid="metaid_5" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9699608" metaid="metaid_1" name="alectinib [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9699608" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9702126" metaid="metaid_3" name="lorlatinib [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7476" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9702126" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9717270" metaid="metaid_4" name="ASP3026-resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9717270" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9702330" metaid="metaid_6" name="ASP-3026 [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25026277" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7740" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9702330" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9700568" metaid="metaid_7" name="NVP-TAE684-resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18923525" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21791641" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21948233" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700568" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9700560" metaid="metaid_8" name="alectinib resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26464158" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25393796" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27130468" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31374369" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24509625" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700560" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9699602" metaid="metaid_9" name="ceritinib [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7397" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9699602" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9699597" metaid="metaid_10" name="crizotinib [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:4903" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9699597" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9700553" metaid="metaid_11" name="ceritinib-resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26464158" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24675041" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30683630" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28434515" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700553" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9699601" metaid="metaid_12" name="brigatinib [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7741" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9699601" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9714046" metaid="metaid_13" name="brigatinib-resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31668326" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9714046" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9700564" metaid="metaid_14" name="crizotinib resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21502504" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21791641" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22235099" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20979473" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21948233" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21030459" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31712133" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30089600" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23434628" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27045755" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23344087" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31749991" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24675041" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25393798" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24736079" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22277784" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30675302" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700564" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9699607" metaid="metaid_15" name="NVP-TAE684 [cytosol]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome ChemicalDrug. A drug</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:5714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9699607" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9714053" metaid="metaid_16" name="lorlatinib-resistant ALK mutants [plasma membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31943796" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:29650534" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31749991" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31616196" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9714053" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UM73" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9715355" metaid="metaid_17" name="lorlatinib-resistant ALK mutants don't bind lorlatinib" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants are resistant to inhibition by lorlatinib:ALK I1171N: Ouseph et al, 2019ALK I1171S: Takahashi et al, 2020ALK L1196M: Yoda et al, 2018ALK L1198F: Yoda et al, 2018ALK G1202R: Kougioumtzi et al, 2019ALK G1269A: Kougioumtzi et al, 2019; Takahashi et al, 2020; Yoda et al, 2018</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-02-16T16:38:40Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715355" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31943796" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:29650534" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31749991" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31616196" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715355" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9715355_input_9702126" sboTerm="SBO:0000010" species="species_9702126" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9715355_input_9714053" sboTerm="SBO:0000010" species="species_9714053" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9700646" metaid="metaid_18" name="ASP-3026- resistant ALK mutants don't bind ASP-3026" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants are resistant to inhibition by ASP-3026:ALK T1551M: Amin et al 2016ALK I1171S: Amin et al 2016ALK I1171T: Katayama et al, 2014ALK F1174L: Amin et al, 2016 (moderate)ALKR 1192P: Amin et al, 2016ALK G1269A: Amin et al, 2016 (moderate)</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-09-15T22:25:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700646" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700646" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9700646_input_9717270" sboTerm="SBO:0000010" species="species_9717270" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9700646_input_9702330" sboTerm="SBO:0000010" species="species_9702330" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9700656" metaid="metaid_19" name="alectinib resistant ALK mutants don't bind alectinib" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants show resistance to alectinib:ALK L1122V: Ceccon et al, 2015ALK I1171N: Toyokawa et al, 2014; Ou et al, 2014; Gainor et al, 2016ALK I1171S: Gainor et al 2016; Ou et al, 2014; Ou et al, 2016ALK I1171T: Gainor et al, 2016; Ou et al, 2014; Zdzalik et al, 2014; Katayama et al, 2014ALK F1174C: Ou et al, 2016ALK V1180L: Katayama et al, 2014ALK L1196M: Ceccon et al, 2015 (moderate); Gainor et al, 2016ALK L1198F: Ceccon et al, 2015ALK G1202R: Makimoto et al, 2019; Lin et al, 2016; Gainor et al, 2016ALK S1206C: Ceccon et al, 2015</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-09-15T22:25:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700656" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31374369" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27130468" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25393798" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25393796" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26464158" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24509625" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700656" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9700656_input_9699608" sboTerm="SBO:0000010" species="species_9699608" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9700656_input_9700560" sboTerm="SBO:0000010" species="species_9700560" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9700658" metaid="metaid_20" name="ceritinib-resistant ALK mutants don't bind ceritinib" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants are resistant to inhibition by ceritinib:ALK L1122V: Ceccon et al, 2015ALK I1171S: Amin et al, 2016ALK F1174C: Gainor et al, 2016; Friboulet et al, 2014ALK F1174L: Gainor et al, 2016; Wang et al, 2017ALK F1174V: Friboulet et al, 2014ALK L1196M: Friboulet et al, 2014; Gainor et al, 2016; Ceccon et al, 2015ALK L1198F: Ceccon et al, 2015ALK G1202R: Gainor et al, 2016; Friboulet et al, 2014; Lee et al, 2019ALK D1203N: Wang et al, 2017ALK S1206C: Ceccon et al, 2015ALK G1269A: Friboulet et al, 2014</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-09-15T22:25:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700658" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24675041" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30683630" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700658" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9700658_input_9699602" sboTerm="SBO:0000010" species="species_9699602" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9700658_input_9700553" sboTerm="SBO:0000010" species="species_9700553" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9715356" metaid="metaid_21" name="brigatinib-resistant ALK mutants don't bind brigatinib" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants show resistance to brigatinib:ALK L1122V: Ceccon et al, 2015ALK I1171N: Ceccon et al, 2013ALK 1171S: Amin et al, 2016ALK I1171T: Katayama et al, 2021 (moderate)ALK L1196M: Sharma et al, 2019; Ceccon et al, 2015 (moderate) ALK L1198F: Ceccon et al, 2015ALK G1202R: Sharma et al, 2019; Gainor et al, 2016ALK D1203N: Gainor et al, 2016ALK S1206C: Ceccon et al, 2015</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-02-16T16:38:40Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715356" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31668326" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25421750" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25228534" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27009859" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715356" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9715356_input_9714046" sboTerm="SBO:0000010" species="species_9714046" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9715356_input_9699601" sboTerm="SBO:0000010" species="species_9699601" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9715357" metaid="metaid_22" name="crizotinib-resistant ALK mutants don't bind crizotinib" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants show resistance to inhibition by crizotinib:ALK L1122V: Ceccon et al, 2015 (moderate)ALK T1151dup: Katayama et al, 2012ALK T1151M: Noe et al, 2020ALK L1152R: Sasaki et al, 2011ALK C1156Y: Noe et al, 2020; Saber et al 2016; Huang et al, 2013; Choi et al, 2010; Gainor et al, 2016ALK I1171N: Gainor et al, 2016; Zhang et al, 2011; Ceccon et al, 2013ALK I1171S: Gainor et al, 2016; Zhang et al, 2011ALK I1171T: Noe et al, 2020; Toyokawa et al, 2014; Gainor et al, 2016; Zhang et al, 2011; Zdzalik et al, 2014; Katayama et al, 2014ALK F1174C: Noe et al, 2020; Friboulet et al, 2014ALK F1174L: Noe et al, 2020; Sasaki et al, 2010; Heuckmann et al, 2011ALK F1174V: Noe et al, 2020; Ou et al, 2014ALK V1180L: Katayama et al, 2014ALK L1196M: Gainor et al, 2016; Huang et al, 2013; Katayama et al, 2012; Kim et al, 2013; Choi et al, 2010; Doebele et al, 2012; Friboulet et al, 2014; Heuckmann et al, 2011; Huang et al, 2013ALK L1196Q: Ceccon et al, 2013ALK L1198P: Heuckmann et al, 2011ALK G1202R: Katayama et al, 2012; Noe et al, 2020; Kougiomtzi et al, 2019; Gainor et al, 2016, Ou et al, 2016; Chuang et al, 2019ALK D1203N: Heuckmann et al, 2011ALK S1206C: Ceccon et al, 2015ALK S1206F: Noe et al, 2020ALK S1206Y: Gainor et al, 2016; Friboulet et al, 2014; Katayama et al, 2012; Noe et al, 2020ALK G1228A: Ai et al, 2018ALK G1269A: Noe et al, 2020; Saber et al, 2016; Gainor et al, 2016; Friboulet et al, 2014; Huang et al, 2013; Kim et al, 2013; Xu et al, 2019; Doebele et al, 2012; Heuckmann et al, 2011; Amin et al, 2016 ALK G1269S: Heuckmann et al, 2011</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-02-16T16:38:40Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715357" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21502504" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21791641" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22277784" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22235099" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20979473" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21948233" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21030459" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27432227" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31712133" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30089600" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23434628" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27045755" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23344087" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31749991" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24675041" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25393798" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24736079" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30675302" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9715357" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9715357_input_9699597" sboTerm="SBO:0000010" species="species_9699597" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9715357_input_9700564" sboTerm="SBO:0000010" species="species_9700564" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9700114" metaid="metaid_23" name="NVP-TAE684-resistant ALK mutants don't bind NVP-TAE684" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The following ALK mutants are resistant to inhibiton by NVP-TAE684ALK L1152R: Sasaki et al, 2011ALK T1171N: Ceccon et al, 2013ALK L1198P: Heuckmann et al, 2011ALK D1203N: Heuckmann et al, 2011ALK A1234T: George et al, 2008</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rothfels</vCard:Family>
+                      <vCard:Given>Karen</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-09-14T06:20:32Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2021-03-22T00:37:25Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700114" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21791641" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23239810" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21948233" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18923525" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9700114" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9700114_input_9700568" sboTerm="SBO:0000010" species="species_9700568" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9700114_input_9699607" sboTerm="SBO:0000010" species="species_9699607" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

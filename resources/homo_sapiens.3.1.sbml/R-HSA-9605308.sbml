@@ -1,0 +1,2226 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:33 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_9605308" metaid="metaid_0" name="Diseases of Base Excision Repair">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Germline mutations, single nucleotide polymorphisms (SNPs) and somatic mutations in several genes involved in base excision repair (BER), a DNA repair pathway where a damaged DNA base is excised and replaced with a correct base, are involved in the development of cancer and several other oxidative stress-related diseases. For review, please refer to Fu et al. 2012, Fletcher and Houlston 2010, Brenerman et al. 2014, Patrono et al. 2014, and D'Errico et al. 2017.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Orlic-Milacic</vCard:Family>
+                  <vCard:Given>Marija</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Orlic-Milacic</vCard:Family>
+                  <vCard:Given>Marija</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2018-04-09T15:56:46Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2023-10-11T17:40:25Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2018-05-11T17:06:50Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9605308" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:22237395" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:20414203" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:27932076" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:25493225" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:25355293" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_7660" metaid="metaid_2" name="nucleoplasm" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005654" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_8" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9656269" metaid="metaid_1" name="OGG1 mutants (8oxoG binding) [nucleoplasm]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656269" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_110180" metaid="metaid_3" name="DHU-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-110180" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-110180" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-110180" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_110198" metaid="metaid_4" name="(8oxoG:Ade)-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-110198" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-110198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-110198" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9628740" metaid="metaid_5" name="NEIL1 G83D:DHU-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q96FI4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628740" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96FI4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9658815" metaid="metaid_6" name="SOH-C326-OGG1 S326C [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24632493" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9658815" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasVersion>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/mod/terms?obo_id=MOD:00210" />
+                </rdf:Bag>
+              </bqbiol:hasVersion>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9657042" metaid="metaid_7" name="OGG1beta G12E [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12509224" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9657042" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9628768" metaid="metaid_9" name="NEIL1 G83D:FapyG-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q96FI4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628768" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96FI4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9629264" metaid="metaid_10" name="NEIL3 D132V:Gh-DNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q8TAT5). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629264" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8TAT5" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9658769" metaid="metaid_11" name="OGG1 S326C [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26089588" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24632493" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22451681" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21376741" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15073047" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11459633" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10497264" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9658769" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_3785707" metaid="metaid_12" name="ROS [nucleoplasm]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:26523" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-3785707" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9657134" metaid="metaid_13" name="OGG1  mutants:FapyG-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (4xO15527). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9657134" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9630232" metaid="metaid_14" name="NTHL1 D239Y:DHU-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P78549). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630232" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P78549" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_110176" metaid="metaid_15" name="Tg-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-110176" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-110176" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-110176" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9628771" metaid="metaid_16" name="NEIL1 G83D:FapyA-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q96FI4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628771" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96FI4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9608300" metaid="metaid_17" name="MUTYH binding LOF mutants [nucleoplasm]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9608300" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UIF7" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9656301" metaid="metaid_18" name="OGG1 mutants:(8oxoG:Cyt)-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (11xO15527). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656301" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15527" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_110184" metaid="metaid_19" name="(8oxoG:Cyt)-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-110184" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-110184" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-110184" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_110178" metaid="metaid_20" name="Cg-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-110178" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-110178" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-110178" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_5643990" metaid="metaid_21" name="FapyA-dsDNA [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5643990" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5643990" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5643990" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9630217" metaid="metaid_22" name="NTHL1 truncation mutants [nucleoplasm]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome CandidateSet. A list of entities, one or more of which might perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630217" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P78549" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9630235" metaid="metaid_23" name="NTHL1 D239Y:Tg-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P78549). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630235" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P78549" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_9629915" metaid="metaid_24" name="NEIL1 Q282* [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_24">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96FI4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629915" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9629152" metaid="metaid_25" name="NEIL1 G83D,NEIL1 E28del:Tg-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xQ96FI4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_25">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629152" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96FI4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9605335" metaid="metaid_26" name="MUTYH LOF mutants:(8oxoG:Ade)-dsDNA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (8xQ9UIF7, 23xQ9UIF7). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_26">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9605335" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UIF7" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9628758" metaid="metaid_27" name="NEIL1 G83D does not cleave FapyG" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NEIL1 G83D variant is a low frequency polymorphism, estimated to occur in ~1% of US population (Roy et al. 2007), and is associated with primary sclerosing cholangitis and cholangiocarcinoma (Forsbring et al. 2009). NEIL G83D does not cleave FapyG from damaged DNA (Roy at al. 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_27">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-12T17:46:02Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T17:49:03Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628758" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17389588" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628758" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9628758_input_9628768" sboTerm="SBO:0000010" species="species_9628768" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9605313" metaid="metaid_28" name="Defective MUTYH mutants do not cleave adenine mispaired with 8-oxoguanine" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">MUTYH alpha-3 isoform (MUTYH-3) mutants MUTYH-3 Y165C and MUTYH-3 G382D have impaired ability to cleave adenine mispaired with 8-oxoguanine (OGUA:Ade, also known as 8-oxoG:A), and also show a reduced binding to the OGUA:Ade substrate (Jones et al. 2002, Chmiel et al. 2003, Wooden et al. 2004, Parker et al. 2005, Ali et al. 2008, Molatore et al. 2010, D'Agostino et al. 2010, Raetz et al. 2012). Impairment of catalytic activity was confirmed for the corresponding MUTYH gamma-3 isoform (MUTYH-6) mutants, MUTYH-6 Y151C and MUTYH-6 G368D (Gotto et al. 2010). Residues Y165 and G382 are conserved in mutY of Escherichia coli (Y82 and G253). Introduction of Y82C and G253D mutations into E. coli mutY significantly reduces the catalytic activity of bacterial mutY towards the OGUA:Ade substrate (Al-Tassan et al. 2002, Chmiel et al. 2003). MUTYH-3 Y165C and MUTYH-3 G382D are the two most common MUTYH mutations in patients of European origin affected by MUTYH-associated polyposis (MAP), also known as familial adenomatous polyposis 2 (FAP2) (Sieber et al. 2003, Sampson et al. 2003).MUTYH-3 Q324H was reported as the most prevalent mutant in Japanese MAP patients (Yanaru-Fujisawa et al. 2008), and results in partial impairment of MUTYH DNA glycosylase activity (Ali et al. 2008). Q324H is a common polymorphism in some populations (Sampson et al. 2003, Raetz et al. 2012) but is associated with reduced catalytic activity of MUTYH and predisposition to cancer (Raetz et al. 2012).MUTYH mutant MUTYH-3 R227W is unable to bind and process the OGUA:Ade substrate, while the MUTYH-3 V232F mutant shows severely reduced binding and catalytic activity towards OGUA:Ade. Neither MUTYH-3 R227W nor MUTYH-3 V232F can complement the mutY deficient E. coli cells (Bai et al. 2005). Mutation R231L lies in the same region and MUTYH-3 R231L mutants also show impaired binding to OGUA:Ade and no glycosylase activity. As expected, MUTYH-3 R231L was unable to complement E. coli mutY mutants (Bai et al. 2007). MUTYH-3 R231H mutant, defective in DNA binding and glycosylase activity, was reported in both adenomatous polyposis (Ali et al. 2008) and lung squamous cell carcinoma.MUTYH-3 A459D mutant shows significantly reduced repair of OGUA:Ade mismatch and cannot complement the defective mutY in E. coli (Alhopuro et al. 2005).Mutants MUTYH-3 G272E and MUTYH-3 A359V, reported in Japanese patients with adenomatous polyposis and wild-type APC gene, have impaired DNA glycosylase activity, based on studies with mouse Mutyh proteins carrying synonymous mutations. Affected residues, G272 and A359, are conserved in prokaryotic mutY and mouse Mutyh (Yanaru-Fujisawa et al. 2008). MUTYH-3 A359S mutant was reported in medulloblastoma (Pugh et al. 2012). This mutant has not been functionally tested, but is predicted to be pathogenic and is annotated as a candidate LOF mutant.Mutants MUTYH-3 R260Q and MUTYH-3 P281L show impaired DNA binding and glycosylase activity, with MUTYH-3 P281L being more severely affected (Ali et al. 2008). In addition to adenomatous polyposis, MUTYH-3 R260Q was reported in stomach cancer and primary sclerosing cholangitis, a risk factor for development of cholangiocarcinoma (Forsbring et al. 2009). MUTYH-3 R260W mutant was detected in melanoma, skin squamous cell carcinoma, and chondrosarcoma (Tarpey et al. 2013, Pickering et al. 2014, Li et al. 2015). R260W substitution is predicted to be pathogenic, but has not been functionally tested, and therefore MUTYH-3 R260W was annotated as a candidate LOF mutant.Mutants MUTYH-3 P391L and MUTYH-3 Q324R show reduced DNA glycosylase activity. While MUTYH-3 Q324R is able to complement E. coli mutY mutants, MUTYH-3 P391L is not (Kundu et al. 2009). MUTYH-6 P377L, a gamma-3 isoform mutant corresponding to MUTYH-3 P391L, is also not functional (Goto et al. 2010, Shinmura et al. 2012).Loss-of-function of MAP-associated MUTYH mutants MUTYH-3 R171W, MUTYH-3 W138_M139insIW (also known as MUTYH 137insIW) and MUTYH-3 E466del was confirmed by expression of recombinant human proteins in Mutyh knockout mouse cells and measuring accumulation of OGUA in the genome and hypersensitivity to oxidative stress (Molatore et al. 2010), as well as by in vitro evaluation of their catalytic activity using the surface plasmon resonance technology (D'Agostino et al. 2010). Loss-of-function was also confirmed for MUTYH-6 E452del mutant, which corresponds to MUTYH-3 E466del (Goto et al. 2010).Frameshift mutations in MUTYH, which result in MUTYH protein truncation, also occur in MAP patients. The nonsense mutants MUTYH-3 Y90*, MUTYH-3 Q377* and MUTYH-3 E466*, and frameshift mutant MUTYH-3 A368fs26* (commonly known as MUTYH 1103delC) are neither able to bind target DNA nor excise adenine mispaired with OGUA (Ali et al. 2008).Impaired catalytic activity was shown for MUTYH gamma-3 isoform mutants MUTYH-6 I195V, MUTYH-6 M255V, MUTYH-6 R154H and MUTYH-3 L360P, but the corresponding alpha-3 isoform mutants have not been tested (Goto et al. 2010, Shinmura et al. 2012). A MUTYH missense mutation corresponding to R154H was reported in pancreatic ductal adenocarcinoma (Witkiewicz et al. 2015).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_28">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-04-09T16:00:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-05-11T16:37:40Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9605313" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15987719" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12393807" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12628248" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15036665" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15673720" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16134146" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17081686" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18534194" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19836313" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19953527" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20418187" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20848659" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23322991" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22926731" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12606733" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9605313" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22820256" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18422726" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23770606" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12853198" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25855536" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11818965" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25589618" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25303977" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:9256" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:0050424" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9605313_input_9605335" sboTerm="SBO:0000010" species="species_9605335" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630044" metaid="metaid_29" name="Defective NTHL1 truncation mutants do not bind formamidopyrimidine (FapyA)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NTHL1 Q90TER (NTHL1 Q90*) truncation mutant (Weren et al. 2015) lacks the DNA binding domain and the glycosylase domain and is thus predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing formamidopyrimidine (FapyA), although this has not been experimentally tested. NTHL1 Q287TER (NTHL1 Q287*) truncation mutant (Broderick et al. 2017) lacks a portion of the DNA binding domain, including glutamine residue Q287, important for substrate recognition (Robey-Bond et al. 2017) and is predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing formamidopyrimidine (FapyA), although this has not been experimentally tested.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_29">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:26:29Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630044" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25938944" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27713038" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630044" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28292631" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630044_input_5643990" sboTerm="SBO:0000010" species="species_5643990" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9630044_input_9630217" sboTerm="SBO:0000010" species="species_9630217" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9629245" metaid="metaid_30" name="NEIL3 D132V does not cleave 5-guanidinohydantoin (Gh)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NEIL3 D132V is a NEIL3 disease variant caused by a missense mutation that results in the substitution of aspartic acid residue (D) at position 132 to valine (V). NEIL3 D132V is unable to cleave 5-guanidinohydantoin (Gh) from oxidatively damaged DNA. Individuals harbouring a homozygous NEIL3 D132V mutation are predisposed to development of autoimmune diseases (Massaad et al. 2016). Primary fibroblasts from a patient with a NEIL3 D132V homozygous mutation show an increase in telomere loss compared to control wild type fibroblasts derived from the patient's healthy sibling (Zhou et al. 2017).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_30">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-19T18:09:06Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-01-04T16:21:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629245" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27760045" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629245" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28854357" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:417" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9629245_input_9629264" sboTerm="SBO:0000010" species="species_9629264" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9658813" metaid="metaid_31" name="OGG1 S326C is oxidized" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">OGG1 S326C is a frequent genetic polymorphism, present in more than 20% of people of European and Asian descent (Janssen et al. 2001, Moritz et al. 2014). On its own, substitution of serine with cysteine at position 326 does not affect the catalytic activity of OGG1 (Dherin et al. 1999, Janssen et al. 2001, Moritz et al. 2014). However, under oxidative stress, OGG1 S326C variant is more susceptible to oxidation or nitrosation than the wild type enzyme (Moritz et al. 2014), which diminishes catalytic activity and leads to accumulation of genomic 8-oxoguanine (8oxoG) (Yamane et al. 2004, Moritz et al. 2014) under conditions of oxidative stress (Kershaw and Hodges 2012). This may be due to decreased specificity of OGG1 S326C for 8oxoG and FapyG (Dherin et al. 1999).The frequency of OGG1 S326C allele is increased in NSCLC patients and the level of 8-oxodG is higher in lung tissue and leukocytes of these patients (Janik et al. 2011). OGG1 S326C variant is associated with an increased breast cancer risk (Ali et al. 2015).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_31">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-08-19T00:07:19Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9658813" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24632493" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21376741" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26089588" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9658813" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9658813_input_3785707" sboTerm="SBO:0000010" species="species_3785707" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9658813_input_9658769" sboTerm="SBO:0000010" species="species_9658769" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9658813_output_9658815" sboTerm="SBO:0000011" species="species_9658815" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9656252" metaid="metaid_32" name="Defective OGG1 mutants do not excise FapyG" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">OGG1 R46Q mutant, reported in renal carcinoma, and OGG1 R154H mutant, reported in stomach cancer cell line MKN4 (Bruner et al. 2000), show decreased excision of FapyG from dsDNA (Audebert, Radicella et al. 2000), with the function of OGG1 R154H being more severely impaired. It is uncertain whether binding to FapyG in dsDNA substrate is affected in OGG1 R46Q and OGG1 R154H.OGG1 R46L has not been functionally studied but has been reported in cancer and predicted to be pathogenic. It is annotated as a candidate disease variant based on its similarity with OGG1 R46L.OGG1 S326C is a frequent genetic polymorphism in people of European and Asian descent. OGG1 S326C variant is susceptible to oxidative modifications, leading to diminished catalytic activity (Yamane et al. 2004, Moritz et al. 2014) under conditions of oxidative stress (Kershaw and Hodges 2012). This may be due to decreased specificity of OGG1 S326C for FapyG (Dherin et al. 1999).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_32">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10908322" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10497264" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10706276" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22451681" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15073047" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24632493" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9656252_input_9657134" sboTerm="SBO:0000010" species="species_9657134" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9608288" metaid="metaid_33" name="Defective MUTYH mutants do not bind adenine mispaired with 8-oxoguanine" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">MUTYH alpha-3 isoform (MUTYH-3) mutants MUTYH-3 Y165C and MUTYH-3 G382D show reduced binding to adenine mispaired with 8-oxoguanine (OGUA:Ade, also known as 8-oxoG:A) (Chmiel et al. 2003, Parker et al. 2005, Ali et al. 2008, Molatore et al. 2010, D'Agostino et al. 2010). MUTYH-3 Y165C and MUTYH-3 G382D are the two most common MUTYH mutations in patients of European origin affected by MUTYH-associated polyposis (MAP), also known as familial adenomatous polyposis 2 (FAP2) (Sieber et al. 2003, Sampson et al. 2003).MUTYH mutant MUTYH-3 R227W is unable to bind the OGUA:Ade substrate, while the MUTYH-3 V232F mutant shows severely reduced binding. Mutation R231L lies in the same region and MUTYH-3 R231L mutants also show impaired binding to OGUA:Ade. MUTYH-3 R231H mutant, defective in DNA binding, was reported in both adenomatous polyposis (Ali et al. 2008) and lung squamous cell carcinoma.Mutants MUTYH-3 R260Q and MUTYH-3 P281L show impaired DNA binding, with MUTYH-3 P281L being more severely affected (Ali et al. 2008). In addition to adenomatous polyposis, MUTYH-3 R260Q was reported in stomach cancer and primary sclerosing cholangitis, a risk factor for development of cholangiocarcinoma (Forsbring et al. 2009). Frameshift mutations in MUTYH, which result in MUTYH protein truncation, also occur in MAP patients. The nonsense mutants MUTYH-3 Y90*, MUTYH-3 Q377* and MUTYH-3 E466*, and frameshift MUTYH-3 A368fs26* (commonly known as MUTYH 1103delC) are not able to bind target DNA (Ali et al. 2008).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_33">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-05-11T16:37:40Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-05-11T17:06:50Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9608288" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12628248" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15987719" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18534194" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19953527" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20418187" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12853198" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12606733" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9608288" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:9256" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:0050424" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9608288_input_9608300" sboTerm="SBO:0000010" species="species_9608300" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9608288_input_110198" sboTerm="SBO:0000010" species="species_110198" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630043" metaid="metaid_34" name="Defective NTHL1 truncation mutants do not bind thymine glycol (Tg)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NTHL1 Q90TER (NTHL1 Q90*) truncation mutant (Weren et al. 2015) lacks the DNA binding domain and the glycosylase domain and is thus predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing thymine glycol (Tg), although this has not been experimentally tested. NTHL1 Q287TER (NTHL1 Q287*) truncation mutant (Broderick et al. 2017) lacks a portion of the DNA binding domain, including glutamine residue Q287, important for substrate recognition (Robey-Bond et al. 2017) and is predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing thymine glycol (Tg), although this has not been experimentally tested.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_34">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:26:29Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630043" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25938944" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27713038" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630043" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28292631" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630043_input_110176" sboTerm="SBO:0000010" species="species_110176" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9630043_input_9630217" sboTerm="SBO:0000010" species="species_9630217" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9656250" metaid="metaid_35" name="Defective OGG1 mutants do not excise 8-oxoguanine" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">OGG1 missense mutants OGG1 R46Q (Audebert, Chevillard et al. 2000; Audebert, Radicella et al. 2000), reported in clear cell renal carcinoma, and OGG1 R154H (Audebert, Radicella et al. 2000), reported in gastric cancer cell line MKN4 (Bruner et al. 2000), show a diminished 8-oxoguanine (8oxoG)-directed DNA glycosylase activity, with the function of OGG1 R154H being more severely impaired. The first functional study of OGG1 R154H reported catalytic activity similar to the wild type OGG1, but promiscuous substrate binding, which could result in a mutator phenotype (Bruner et al. 2000).OGG1 R131Q mutant, reported in lung cancer, shows the loss of 8oxoG-directed glycolytic activity (Chevillard et al. 1998), which, based on structural studies, is predicted to be the consequence of misfolding of the active site (Bruner et al. 2000, Anderson and Dagget 2009). Distortion of the active site was also found to be the cause of impaired function of OGG1 R46Q and OGG1 R154H.OGG1 missense mutant, OGG1 R229Q, reported in the acute myeloid leukemia-derived cell line KG-1, shows a loss of 8oxoG-directed DNA glycosylase activity (Hyun et al. 2000, Hyun et al. 2002), which is due to thermolability of the OGG1 R229Q mutant (Hill and Evans 2007).OGG1 frameshift mutant, OGG1 P266fs139*, reported in Alzheimer's disease, exhibits loss of glycosylase activity and is unable to excise 8oxoG from damaged DNA (Mao et al. 2007).It is uncertain whether substrate binding is affected in OGG1 R46Q, OGG1 R229Q and OGG1 P266fs139*. Excision of FapyG from dsDNA by OGG1 R46Q, OGG1 R131Q, OGG1 R229Q and OGG1 P266fs139* has not been tested.OGG1 R46L and OGG1 R131G have not been functionally studied but have been reported in cancer and predicted to be pathogenic. They are annotated as candidate disease variants based on their similarity with OGG1 R46Q and OGG1 R131Q, respectively.OGG1 S326C is a frequent genetic polymorphism in people of European and Asian descent. OGG1 S326C variant is susceptible to oxidation, leading to diminished catalytic activity and accumulation of 8oxoG (Yamane et al. 2004, Moritz et al. 2014) under conditions of oxidative stress (Kershaw and Hodges 2012). This may be due to decreased specificity of OGG1 S326C for 8oxoG (Dherin et al. 1999).Lysine 249 (K249) of OGG1 is directly involved in the nucleophilic attack of the N-glycosidic bond while aspartate 268 (D268) of OGG1 primes K249 for the nucleophilic attack. Both K249 and D268 are critical for the excision of 8oxoG lesions from damaged DNA. By directed mutagenesis, OGG1 K249Q (Nash et al. 1997), OGG1 D268A (Bjoras et al. 2002) and OGG1 D268N (Bjoras et al. 2002, Norman et al. 2003, Sebera et al. 2017) mutants were shown to be non-functional in 8oxoG cleavage. Naturally occurring variant alleles of OGG1 that produce OGG1 K249Q, OGG1 D268A and OGG1 D268N have been reported in human populations (ClinGene Allele Registry - Pawliczek et al. 2018) but have so far not been associated with a specific disease.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_35">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656250" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17426120" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11002420" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17651912" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11827746" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10987279" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10908322" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10706276" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9662341" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19537786" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24632493" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22451681" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10497264" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11902834" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12578369" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9331411" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28334993" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656250" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30311374" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:10652" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9656250_input_9656301" sboTerm="SBO:0000010" species="species_9656301" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9629917" metaid="metaid_36" name="NEIL1 Q282TER does not translocate to the nucleus" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">A rare NEIL1 variant reported in the Japanese population results in a truncated NEIL1 protein, NEIL1 Q282TER, which lacks the putative nuclear localization signal (NLS). NEIL1 Q282TER localizes to the cytosol and, due to this mislocalization, is not able to access damaged DNA substrates. Several NEIL truncation mutations that remove the NLS have been reported in different cancer types and correlate with increased mutational loads, but they have not been functionally studied. NEIL1 Q282TER has not yet been associated with any specific cancer type or cancer predisposition, but is the only functionally studied NEIL1 truncation mutant that lacks the NLS (Shinmura et al. 2015).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_36">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T00:52:06Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T17:49:03Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629917" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26095805" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629917" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9629917_input_9629915" sboTerm="SBO:0000010" species="species_9629915" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_9657051" metaid="metaid_37" name="OGG1beta G12E does not translocate to mitochondria" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">A missense mutation in OGG1, reported in kidney cancer, leads to substitution of glycine at position 12 with glutamic acid residue, disrupting the mitochondrial targeting sequence at the N-terminus of OGG1. OGG1beta G12E mutant is unable to translocate to the mitochondrion (Audebert et al. 2002). It is uncertain whether OGG1beta participates in the repair of 8-oxoguanine lesions in mitochondrial DNA. While some studies have reported DNA glycosylase activity of OGG1 beta (reviewed by Furihata 2015) and preservation of this activity in OGG1beta G12E mutant (Audebert et al. 2002), other studies have reported lack of DNA glycosylase activity in OGG1beta (Hashiguchi et al. 2004).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_37">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-08-06T11:51:28Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9657051" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12509224" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9657051" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15494448" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27350816" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9657051_input_9657042" sboTerm="SBO:0000010" species="species_9657042" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630055" metaid="metaid_38" name="NTHL1 D239Y does not cleave dihydrouracil (DHU)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">In the NTHL1 D239Y variant, the substitution of aspartic acid residue at position 239 with tyrosine results in an NTHL1 protein that is still able to bind to damaged DNA containing dihydrouracil (DHU), but is unable to cleave DHU (Galick et al. 2013).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_38">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:29:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630055" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23940330" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630055" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630055_input_9630232" sboTerm="SBO:0000010" species="species_9630232" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9629166" metaid="metaid_39" name="Defective NEIL1 variants do not cleave Tg" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NEIL1 G83D variant is a low frequency polymorphism, estimated to occur in ~1% of US population (Roy et al. 2007), and is associated with primary sclerosing cholangitis and cholangiocarcinoma (Forsbring et al. 2009). NEIL1 G83D does not cleave thymine glycol (Tg) from damaged DNA (Prakash et al. 2014).NEIL1 E28del, an in-frame deletion variant of NEIL1 reported in gastric (stomach) cancer, where glutamate at position 28 is deleted, does not cleave Tg from damaged DNA (Shinmura et al. 2008).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_39">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-19T00:49:45Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T17:49:03Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629166" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24382305" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15319300" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9629166" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17389588" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9629166_input_9629152" sboTerm="SBO:0000010" species="species_9629152" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9656254" metaid="metaid_40" name="Defective OGG1 mutants show decreased binding to 8-oxoguanine" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">OGG1 missense mutants reported in Alzheimer's disease, OGG1 A53T and OGG1 A288V, show decreased DNA glycosylase activity which is due to decreased binding to 8-oxoguanine substrate (Mao et al. 2007). Binding of OGG1 A53T and OGG1 A288V to 2,6-diamino-4-hydroxy-5-formamidopyrimidine (FapyG), a damaged ring-opened guanine that is also an OGG1 substrate, has not been tested.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_40">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2019-07-30T11:05:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656254" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17426120" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9656254" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:10652" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9656254_input_9656269" sboTerm="SBO:0000010" species="species_9656269" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9656254_input_110184" sboTerm="SBO:0000010" species="species_110184" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630053" metaid="metaid_41" name="NTHL1 D239Y does not cleave thymine glycol (Tg)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">In the NTHL1 D239Y variant, the substitution of aspartic acid residue at position 239 with tyrosine results in an NTHL1 protein that is still able to bind to damaged DNA containing thymine glycol (Tg), but is unable to cleave Tg (Galick et al. 2013).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_41">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:29:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630053" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23940330" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630053" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630053_input_9630235" sboTerm="SBO:0000010" species="species_9630235" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9628756" metaid="metaid_42" name="NEIL1 G83D does not cleave FapyA" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NEIL1 G83D variant is a low frequency polymorphism, estimated to occur in ~1% of US population (Roy et al. 2007), and is associated with primary sclerosing cholangitis and cholangiocarcinoma (Forsbring et al. 2009). NEIL1 G83D does not cleave FapyA from damaged DNA (Roy at al. 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_42">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-12T17:46:02Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T17:49:03Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628756" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17389588" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628756" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9628756_input_9628771" sboTerm="SBO:0000010" species="species_9628771" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630047" metaid="metaid_43" name="Defective NTHL1 truncation mutants do not bind cytosine glycol (Cg)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NTHL1 Q90TER (NTHL1 Q90*) truncation mutant (Weren et al. 2015) lacks the DNA binding domain and the glycosylase domain and is thus predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing cytosine glycol (Cg), although this has not been experimentally tested. NTHL1 Q287TER (NTHL1 Q287*) truncation mutant (Broderick et al. 2017) lacks a portion of the DNA binding domain, including glutamine residue Q287, important for substrate recognition (Robey-Bond et al. 2017) and is predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing cytosine glycol (Cg), although this has not been experimentally tested.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_43">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:26:29Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630047" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25938944" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27713038" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630047" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28292631" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630047_input_110178" sboTerm="SBO:0000010" species="species_110178" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9630047_input_9630217" sboTerm="SBO:0000010" species="species_9630217" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9630045" metaid="metaid_44" name="Defective NTHL1 truncation mutants do not bind dihydrouracil (DHU)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NTHL1 Q90TER (NTHL1 Q90*) truncation mutant (Weren et al. 2015) lacks the DNA binding domain and the glycosylase domain and is thus predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing dihydrouracil (DHU), although this has not been experimentally tested. NTHL1 Q287TER (NTHL1 Q287*) truncation mutant (Broderick et al. 2017) lacks a portion of the DNA binding domain, including glutamine residue Q287, important for substrate recognition (Robey-Bond et al. 2017) and is predicted to be unable to recognize and bind damaged DNA, including damaged DNA containing dihydrouracil (DHU), although this has not been experimentally tested.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_44">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-27T18:26:29Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-12-13T00:20:15Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630045" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25938944" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:27713038" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9630045" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28292631" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9630045_input_110180" sboTerm="SBO:0000010" species="species_110180" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9630045_input_9630217" sboTerm="SBO:0000010" species="species_9630217" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_9628737" metaid="metaid_45" name="NEIL1 G83D does not cleave DHU" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">NEIL1 G83D variant is a low frequency polymorphism, estimated to occur in ~1% of US population (Roy et al. 2007), and is associated with primary sclerosing cholangitis and cholangiocarcinoma (Forsbring et al. 2009). NEIL G83D shows 3-8 fold reduced activity in excising DHU (dihydrouracil) from damaged DNA (Prakash et al. 2014).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_45">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Orlic-Milacic</vCard:Family>
+                      <vCard:Given>Marija</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-12T16:56:07Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2018-11-26T17:49:03Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628737" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24382305" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9628737" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17389588" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19443904" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:162" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9628737_input_9628740" sboTerm="SBO:0000010" species="species_9628740" stoichiometry="1" />
+        </listOfReactants>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

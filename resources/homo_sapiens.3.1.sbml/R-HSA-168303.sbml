@@ -1,0 +1,709 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:50 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_168303" metaid="metaid_0" name="Packaging of Eight RNA Segments">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">For a budding influenza virus to be fully infectious is it essential that it contains a full complement of the eight vRNA segments. Two different models have been proposed for packaging of the vRNPs into newly assembling virus particles; the random incorporation model and the selective incorporation model.The random incorporation model as its name suggests proposes that there is no selection at all on which vRNPs are packaged. It is assumed that each vRNP has equal probability of being packaged, and that if enough vRNPS are packaged a particular percentage of budding virions will receive at least one copy of each genome segment. This model is supported by evidence that infectious virions may possess more than eight vRNPs assuring the presence of a full complement of eight vRNPs in a significant percentage of virus particles. Mathematical analysis of packaging suggested that twelve RNA segments would need to be packaged in order to obtain approximately 10% of virus particles that are fully infectious (Enami, 1991), a number that is compatible with experimental data (Donald, 1954). Due to the low amount of RNA per virion (estimated at 1-2% w/w), enumeration of the precise number of RNAs packaged in a virion is difficult.The selective incorporation model, suggests that each vRNA segment contains a unique "packaging signal" allowing it to act independently, with each vRNA segment being packaged selectively. There is increasing evidence to support the theory of a packaging signal within the coding regions at both the 5' and 3' end of the genomic RNA, with signals being reported for all segments except segment 7 (Ozawa 2007, Muramoto 2006, Fujii 2005, Fujii 2003, Watanabe 2003, Liang 2005). The exact method by which individual vRNP segments are packaged is not known but it has been hypothesized to occur via specific RNA-RNA or protein-RNA interactions. This model is also supported by thin section electron microscopy images of influenza particles that show eight distinct "dots", presumably vRNPs within virus particles (Noda 2006).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Marsh</vCard:Family>
+                  <vCard:Given></vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Mount Sinai School of Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2007-04-16T19:35:07Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2023-10-11T17:40:25Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2007-04-30T17:49:40Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-168303" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0019072" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:0" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_2" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_876" metaid="metaid_4" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_192845" metaid="metaid_1" name="NEP/NS2 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-192845" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_195728" metaid="metaid_3" name="Gycosylated NA Tetramer [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (4xP03468). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195728" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03468" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195940" metaid="metaid_5" name="PB1 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195940" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195943" metaid="metaid_6" name="Segment 6 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, AF389120, P03433, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195943" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389120" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195947" metaid="metaid_7" name="Segment 1 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, AF389115, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195947" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389115" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195950" metaid="metaid_8" name="Segment 2 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, P03485, AF389116, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195950" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389116" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_195925" metaid="metaid_9" name="Intracellular assembly complex [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (165xP03508, 1000xP03466, AF389119, AF389118, 45xP03433, AF389122, AF389117, 45xP03431, 400xP03468, AF389120, AF389121, 1500xP03452, AF389115, AF389116, 3000xP03485, 45xP03428, 240xP06821). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195925" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389119" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389118" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389122" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389117" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03468" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389120" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389121" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03452" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389115" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389116" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06821" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_196496" metaid="metaid_10" name="RNP pre-assembly complex [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (8xP03508, 24xP03466, 8xP03433, AF389118, AF389122, 8xP03485, 8xP03431, 8xP03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-196496" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389118" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389122" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195939" metaid="metaid_11" name="Segment 7 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, AF389121, P03433, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195939" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389121" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195942" metaid="metaid_12" name="Segment 4 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, AF389118, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195942" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389118" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_169073" metaid="metaid_13" name="M1 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-169073" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195948" metaid="metaid_14" name="PA [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195948" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195946" metaid="metaid_15" name="PB2 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195946" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_195738" metaid="metaid_16" name="Glycosylated, palmitylated and folded HA trimer [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (3xP03452). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195738" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03452" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195951" metaid="metaid_17" name="Segment 5 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, AF389119, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195951" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389119" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_195732" metaid="metaid_18" name="palmitylated M2 Tetramer [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (4xP06821). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195732" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06821" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195952" metaid="metaid_19" name="Segment 3 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, AF389117, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195952" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389117" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_195949" metaid="metaid_20" name="Segment 8 RNP [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P03508, 3xP03466, P03433, AF389122, P03485, P03431, P03428). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195949" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03508" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03433" />
+                  <rdf:li rdf:resource="http://www.ebi.ac.uk/ena/data/view/AF389122" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03485" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03431" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03428" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_195752" metaid="metaid_21" name="NP [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P03466" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-FLU-195752" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_195926" metaid="metaid_22" name="Association with M1 at cell membrane" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">As influenza viruses bud from the plasma membrane of infected cells, complete virions are not seen inside cells. In polarized epithelial cells, assembly and budding of influenza occurs from the apical plasma membrane (Schmitt, 2004). For efficient assembly, all virion components must accumulate at the budding site, and it is believed that the viral glycoprotein accumulation determines the site of virus assembly and budding (Nayak, 2004). M1 is thought to be the bridge between the envelope glycoproteins and the RNPs for assembly (Schmitt, 2004). M2 is also required, because if it is not present RNPs are not packaged into budding virions (McCown, 2005), however it role is not known.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gillespie</vCard:Family>
+                      <vCard:Given>Marc E</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Marsh</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Mount Sinai School of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-04-16T22:47:54Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-04-30T17:49:40Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-195926" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15567494" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15298170" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15731254" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-195926" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:8469" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_195926_input_192845" sboTerm="SBO:0000010" species="species_192845" stoichiometry="157" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195728" sboTerm="SBO:0000010" species="species_195728" stoichiometry="100" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195940" sboTerm="SBO:0000010" species="species_195940" stoichiometry="37" />
+          <speciesReference constant="true" id="speciesreference_195926_input_169073" sboTerm="SBO:0000010" species="species_169073" stoichiometry="2992" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195738" sboTerm="SBO:0000010" species="species_195738" stoichiometry="500" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195946" sboTerm="SBO:0000010" species="species_195946" stoichiometry="37" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195948" sboTerm="SBO:0000010" species="species_195948" stoichiometry="37" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195732" sboTerm="SBO:0000010" species="species_195732" stoichiometry="60" />
+          <speciesReference constant="true" id="speciesreference_195926_input_195752" sboTerm="SBO:0000010" species="species_195752" stoichiometry="976" />
+          <speciesReference constant="true" id="speciesreference_195926_input_196496" sboTerm="SBO:0000010" species="species_196496" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_195926_output_195925" sboTerm="SBO:0000011" species="species_195925" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_168895" metaid="metaid_23" name="RNP association" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The random incorporation model as its name suggests proposes that there is no selection at all on which vRNPs are packaged. It is assumed that each vRNP has equal probability of being packaged, and that if enough vRNPS are packaged a particular percentage of budding virions will receive at least one copy of each genome segment. This model is supported by evidence that infectious virions may possess more than eight vRNPs assuring the presence of a full complement of eight vRNPs in a significant percentage of virus particles. Mathematical analysis of packaging suggested that twelve RNA segments would need to be packaged in order to obtain approximately 10% of virus particles that are fully infectious (Enami, 1991), a number that is compatible with experimental data (Donald, 1954). Due to the low amount of RNA per virion (estimated at 1-2% w/w), enumeration of the precise number of RNAs packaged in a virion is difficult.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Marsh</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Mount Sinai School of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-04-16T19:35:07Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2007-04-30T17:49:40Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-168895" />
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0019072" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1833874" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:13174769" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-168895" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0019072" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:8469" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_168895_input_195942" sboTerm="SBO:0000010" species="species_195942" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195943" sboTerm="SBO:0000010" species="species_195943" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195951" sboTerm="SBO:0000010" species="species_195951" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195952" sboTerm="SBO:0000010" species="species_195952" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195950" sboTerm="SBO:0000010" species="species_195950" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195947" sboTerm="SBO:0000010" species="species_195947" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195949" sboTerm="SBO:0000010" species="species_195949" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_168895_input_195939" sboTerm="SBO:0000010" species="species_195939" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_168895_output_196496" sboTerm="SBO:0000011" species="species_196496" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

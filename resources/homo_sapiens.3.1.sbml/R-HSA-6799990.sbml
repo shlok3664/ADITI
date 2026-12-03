@@ -1,0 +1,982 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:48 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_6799990" metaid="metaid_0" name="Metal sequestration by antimicrobial proteins">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Metals are necessary for all forms of life including microorganisms, evidenced by the fact that metal cations are constituents of approximately 40% of all proteins crystallized to date (Waldron KJ et al. 2009; Foster AW et al. 2014; Guengerich FP 2014, 2015). The ability of microorganisms to maintain the intracellular metal quota is essential and allows microorganisms to adapt to a variety of environments. Accordingly, the ability of the host to control metal quota at inflammation sites can influence host-pathogen interactions. The host may restrict microbial growth either by excluding essential metals from the microbes, by delivery of excess metals to cause toxicity, or by complexing metals in microorganisms (Becker KW and Skaar EP 2014).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Shamovsky</vCard:Family>
+                  <vCard:Given>Veronica</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Shamovsky</vCard:Family>
+                  <vCard:Given>Veronica</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2015-09-26T02:50:24Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-10-09T00:56:54Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2015-10-05T00:39:09Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6799990" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:26055725" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:25211180" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_984" metaid="metaid_2" name="extracellular region" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005576" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_1222282" metaid="metaid_4" name="phagocytic vesicle lumen" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0097013" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_266099" metaid="metaid_1" name="Mn2+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29035" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-266099" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_1222282" constant="false" hasOnlySubstanceUnits="false" id="species_1222432" metaid="metaid_3" name="LTF:2xFe3+:2xCO3(2-) [phagocytic vesicle lumen]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P02788, 2x29034, 2x41609). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1222432" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P02788" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29034" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:41609" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-1222432" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1222432" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_74113" metaid="metaid_5" name="Na+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29101" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-74113" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_8944198" metaid="metaid_6" name="S100A8:S100A9:Ca2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP06702, 4x29108, 2xP05109). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25597447" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17553524" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10976885" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16690079" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8944198" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06702" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P05109" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8944198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8944198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8944198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8944198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8944198" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8944198" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_5229238" metaid="metaid_7" name="LCN2:2,5DHBA:Fe3+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (17189, 29034, P80188). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5229238" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17189" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29034" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P80188" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5229238" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5229238" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_6798411" metaid="metaid_8" name="S100A8:S100A9:Ca2+:Mn2+:Na+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2x29101, 2xP06702, 4x29108, 2x29035, 2xP05109). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25597447" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17553524" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23431180" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798411" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29101" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06702" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29035" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P05109" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-6798411" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-6798411" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-6798411" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-6798411" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-6798411" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-6798411" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_6798557" metaid="metaid_9" name="S100A7, S100A7A:Ca2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xQ86SG5, 2xP31151, 2x29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10026247" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19810752" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798557" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q86SG5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P31151" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-6798557" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-6798557" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-6798557" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_1222282" constant="false" hasOnlySubstanceUnits="false" id="species_1222567" metaid="metaid_10" name="LTF [phagocytic vesicle lumen]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P02788" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1222567" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1222567" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1222567-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1222567-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-1222567-4" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_1222282" constant="false" hasOnlySubstanceUnits="false" id="species_2101051" metaid="metaid_11" name="CO3(2-) [phagocytic vesicle lumen]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:41609" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-2101051" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_8944189" metaid="metaid_12" name="S100A8:S100A9:Ca2+:Zn2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (4x29105, 2xP06702, 4x29108, 2xP05109). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17553524" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10976885" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16690079" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23431180" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8944189" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06702" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P05109" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8944189" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8944189" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8944189" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8944189" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8944189" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8944189" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_6798500" metaid="metaid_13" name="S100A7, S100A7A:Ca2+:Zn2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xQ86SG5, 2x29105, 2xP31151, 2x29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10026247" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19810752" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22747601" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798500" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q86SG5" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P31151" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-6798500" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-6798500" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-6798500" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_158417" metaid="metaid_14" name="Zn2+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-158417" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_912516" metaid="metaid_15" name="Fe3+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29034" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-912516" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_1222282" constant="false" hasOnlySubstanceUnits="false" id="species_1222611" metaid="metaid_16" name="Fe3+ [phagocytic vesicle lumen]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29034" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-1222611" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_5229290" metaid="metaid_17" name="LCN2:2,5DHBA [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (17189, P80188). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5229290" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17189" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P80188" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5229290" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5229290" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_984" fast="false" id="reaction_6798474" metaid="metaid_18" name="S100A8:S100A9 binds Zn2+" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Two members of the S100 protein family, S100A8 (also know as migration inhibitory factor-related proteins 8 (MRP8)) and S100A9 (MRP14) are calcium-binding regulators of inflammatory processes and immune response. S100A8 and S100A9 are constitutively expressed in neutrophils, myeloid-derived dendritic cells, platelets, osteoclasts and hypertrophic chondrocytes (Hessian PA et al. 1993; Kumar A et al. 2003; Healy AM et al. 2006; Schelbergen RF et al 2012). In contrast, these molecules are induced under inflammatory stimuli in monocytes/macrophages, microvascular endothelial cells, keratinocytes and fibroblasts (Hessian PA et al. 1993; Eckert RL et al. 2004; Viemann D et al. 2005; McCormick MM et al. 2005; Hsu K et al. 2005). S100A8 and S100A9 are known to have diverse functions including antimicrobial activities. During infectious processes S100A8 and S100A9 are delivered to the tissue abscess by recruited neutrophils. S100A8 and S100A9 exist mainly as a S100A8:S100A9 heterodimer which is termed calprotectin based on its role in innate immunity (Korndorfer IP et al. 2007). Calprotectin inhibits bacterial growth through chelation of extracellular manganese Mn(2+), zinc Zn(2+) and possibly iron Fe(2+) and thus restricts metal-ion availability during infection (Damo SM et al. 2013; Brophy MB et al. 2012, 2013; Hayden JA et al. 2013; Gagnon DM et al. 2015; Nakashige TG et al. 2015). Calprotectin exhibited antimicrobial activity for a broad range of Gram-positive and Gram-negative bacterial pathogens including Staphylococcus aureus, Staphylococcus epidermidis, Staphylococcus lugdunensis, Enterococcus faecalis, Acinetobacter baumannii, Pseudomonas aeruginosa, Escherichia coli, Shigella flexneri and Acinetobacter baumannii (Damo SM et al. 2013; Kehl-Fie TE et al. 2011; Nakashige TG et al. 2015). Both S100A8 and S100A9 belong to the S100 family of helix-turn-helix (EF-hand) calcium Ca(2+)-binding proteins. S100 proteins are involved in a wide range of cellular functions (Donato R et al. 2013; Zackular JP et al. 2015; Vogl et al. 2007). Within cells, S100 proteins are involved in aspects of regulation of proliferation, differentiation, apoptosis, Ca(2+) homeostasis, inflammation and migration/invasion (Donato R et al. 2013). During infection, certain S100 proteins can be secreted or released by cells to act as damage-associated molecular patterns (DAMPs) and interact with pattern recognition receptors to modulate inflammatory responses (Foell D et al. 2007; Vogl et al. 2007). In addition, these inflammatory S100 proteins have antimicrobial function by sequestering essential transition metals from bacteria, preventing their growth (Zackular JP et al. 2015). The fundamental structural unit of S100 proteins is a highly integrated antiparallel dimer (Potts BC et al. 1995; Heizmann CW et al. 2002; Brodersen DE et al. 1999; Moroz OV et al. 2009; Gagnon DM et al. 2015). All S100 proteins form this structure as homodimers. S100A8 and S100A9 are unique among all members of the S100 family because they preferentially form a heterodimer. Calprotectin (S100A8:S100A9) and other S100 proteins are Ca(2+)-activated regulators (Brophy MB et al. 2012; Donato R et al. 2013). Inside the cell, where the basal level of Ca(2+) is in the nanomolar range, S100 proteins can serve as a sensor of Ca(2+)-mediated signals. In the extracellular milieu, S100 proteins are perpetually (Ca2+)-bound because Ca(2+) concentration is in the millimolar range. Ca(2+) is also known to stimulate formation of higher order oligomers of S100 proteins, including S100A8/S100A9 tetramers (Leukert N et al. 2006; Korndörfer IP et al. 2007). Upon dimerization S100A8 and S100A9 form two metal binding sites at the dimer interface, both of which can bind to Zn(2+) with high affinity (Kd Zn(2+) about 10e-9 M) (Damo SM et al. 2013; Brophy MB et al. 2013). A chelation of Mn(2+) involves a single binding site (Kd Mn(2+) around 10e-7 - 10e-8 M) (Damo SM et al. 2013; Hayden JA et al. 2013; Gagnon DM et al. 2015). Thus, calprotectin S100A8:S100A9 inhibits bacterial growth by targeting transition metals and sequestering these metals in a process referred to as nutritional immunity.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-09-19T04:24:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-10-05T00:39:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798474" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25597447" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798474" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11991838" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:14555857" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7552751" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15699168" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10026247" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15191538" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17553524" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23082970" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22127564" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26055713" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16690079" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17767165" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15598812" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21843872" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16682612" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8445331" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23431180" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24245608" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23276281" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26302479" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19386136" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22834835" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16216873" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_6798474_input_8944198" sboTerm="SBO:0000010" species="species_8944198" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_6798474_input_158417" sboTerm="SBO:0000010" species="species_158417" stoichiometry="4" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_6798474_output_8944189" sboTerm="SBO:0000011" species="species_8944189" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_6798528" metaid="metaid_19" name="S100A8:S100A9 binds Mn2+" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">S100A8 and S100A9 are calcium-binding regulators of inflammatory processes and immune response (also know as migration inhibitory factor-related proteins 8 (MRP8) and MRP14). S100A8 and S100A9 are constitutively expressed in neutrophils, myeloid-derived dendritic cells, platelets, osteoclasts and hypertrophic chondrocytes (Hessian PA et al. 1993; Kumar A et al. 2003; Healy AM et al. 2006; Schelbergen RF et al 2012). In contrast, these molecules are induced under inflammatory stimuli in monocytes/macrophages, microvascular endothelial cells, keratinocytes and fibroblasts (Hessian PA et al. 1993; Eckert RL et al. 2004; Viemann D et al. 2005; McCormick MM et al. 2005; Hsu K et al. 2005). S100A8 and S100A9 are known to have diverse functions including antimicrobial activities. During infectious processes S100A8 and S100A9 are delivered to the tissue abscess by recruited neutrophils. S100A8 and S100A9 exist mainly as a S100A8:S100A9 heterodimer which is termed calprotectin based on its role in innate immunity (Korndorfer IP et al. 2007). Calprotectin inhibits bacterial growth through chelation of extracellular manganese Mn(2+), zinc Zn(2+) and possibly iron Fe(2+) and thus restricts metal-ion availability during infection (Damo SM et al. 2013; Brophy MB et al. 2012, 2013; Hayden JA et al. 2013; Gagnon DM et al. 2015; Nakashige TG et al. 2015). Calprotectin exhibited antimicrobial activity for a broad range of Gram-positive and Gram-negative bacterial pathogens including Staphylococcus aureus, Staphylococcus epidermidis, Staphylococcus lugdunensis, Enterococcus faecalis, Acinetobacter baumannii, Pseudomonas aeruginosa, Escherichia coli, Shigella flexneri and Acinetobacter baumannii (Damo SM et al. 2013; Kehl-Fie TE et al. 2011; Nakashige TG et al. 2015). Both S100A8 and S100A9 belong to the S100 family of helix-turn-helix (EF-hand) calcium Ca(2+)-binding proteins. S100 proteins are involved in a wide range of cellular functions (Donato R et al. 2013; Zackular JP et al. 2015; Vogl et al. 2007). Within cells, S100 proteins are involved in aspects of regulation of proliferation, differentiation, apoptosis, Ca(2+) homeostasis, inflammation and migration/invasion (Donato R et al. 2013). During infection, certain S100 proteins can be secreted or released by cells to act as damage-associated molecular patterns (DAMPs) and interact with pattern recognition receptors to modulate inflammatory responses (Foell D et al. 2007; Vogl et al. 2007). In addition, these inflammatory S100 proteins have antimicrobial function by sequestering essential transition metals from bacteria, preventing their growth (Zackular JP et al. 2015). The fundamental structural unit of S100 proteins is a highly integrated antiparallel dimer (Potts BC et al. 1995; Heizmann CW et al. 2002; Brodersen DE et al. 1999; Moroz OV et al. 2009; Gagnon DM et al. 2015). All S100 proteins form this structure as homodimers. S100A8 and S100A9 are unique among all members of the S100 family because they preferentially form a heterodimer. Calprotectin (S100A8:S100A9) and other S100 proteins are Ca(2+)-activated regulators (Brophy MB et al. 2012; Donato R et al. 2013). Inside the cell, where the basal level of Ca(2+) is in the nanomolar range, S100 proteins can serve as a sensor of Ca(2+)-mediated signals. In the extracellular milieu, S100 proteins are perpetually (Ca2+)-bound because Ca(2+) concentration is in the millimolar range. Ca(2+) is also known to stimulate formation of higher order oligomers of S100 proteins, including S100A8/S100A9 tetramers (Leukert N et al. 2006; Korndörfer IP et al. 2007). Upon dimerization S100A8 and S100A9 form two metal binding sites at the dimer interface, both of which can bind to Zn(2+) with high affinity (Kd Zn(2+) about 10e-9 M) (Damo SM et al. 2013; Brophy MB et al. 2013). A chelation of Mn(2+) involves a single binding site (Kd Mn(2+) around 10e-7 - 10e-8 M) (Damo SM et al. 2013; Hayden JA et al. 2013; Gagnon DM et al. 2015). Thus, calprotectin S100A8:S100A9 inhibits bacterial growth by targeting transition metals and sequestering these metals in a process referred to as nutritional immunity.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-09-19T04:24:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-10-05T00:39:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798528" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25597447" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23431180" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23276281" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798528" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11991838" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:14555857" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7552751" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15699168" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10026247" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15191538" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17553524" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23082970" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22127564" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26055713" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16690079" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17767165" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15598812" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21843872" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16682612" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8445331" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24245608" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26302479" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19386136" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22834835" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16216873" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_6798528_input_266099" sboTerm="SBO:0000010" species="species_266099" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_6798528_input_74113" sboTerm="SBO:0000010" species="species_74113" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_6798528_input_8944198" sboTerm="SBO:0000010" species="species_8944198" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_6798528_output_6798411" sboTerm="SBO:0000011" species="species_6798411" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_1222282" fast="false" id="reaction_1222491" metaid="metaid_20" name="Lactoferrin scavenges iron ions" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Lactoferrin is secreted from many tissues to collect stray iron ions that can catalyze unwanted reactions, and to starve microorganisms of this important metal. One molecule of lactoferrin can load two ferric (Fe(3+)) ions together with two carbonate (CO3(2-)) anions (Haridas et al. 1995).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Stephan</vCard:Family>
+                      <vCard:Given>Ralf</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-02-28T08:07:01Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T00:56:54Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-01-10T08:01:33Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1222491" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15299793" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1222491" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_1222491_input_1222567" sboTerm="SBO:0000010" species="species_1222567" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_1222491_input_2101051" sboTerm="SBO:0000010" species="species_2101051" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_1222491_input_1222611" sboTerm="SBO:0000010" species="species_1222611" stoichiometry="2" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_1222491_output_1222432" sboTerm="SBO:0000011" species="species_1222432" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_5229273" metaid="metaid_21" name="LCN2:2,5DHBA binds Fe3+" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Neutrophil gelatinase associated lipocalin (LCN2, NGAL) is a member of the lipocalin superfamily that is involved in iron trafficking both in and out of cells. LCN2 binds iron via an association with 2,5 dihydroxybenzoic acid (2,5DHBA), a siderophore that shares structural similarities with bacterial enterobactin, and delivers or removes iron from the cell via interacting with different receptors, depending on cellular requirement (Goetz et al. 2002, Devireddy et al. 2010). LCN2 is a potent bacteriostatic agent in iron limiting conditions therefore it is proposed that LCN2 participates in the antibacterial iron depletion strategy of the innate immune system (Flo et al. 2004).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2014-01-16T21:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T00:56:54Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2014-01-16T21:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5229273" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12453412" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20550936" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15531878" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5229273" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_5229273_input_912516" sboTerm="SBO:0000010" species="species_912516" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_5229273_input_5229290" sboTerm="SBO:0000010" species="species_5229290" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_5229273_output_5229238" sboTerm="SBO:0000011" species="species_5229238" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_6798489" metaid="metaid_22" name="S100A7 or S100A7A binds Zn2+" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Human S100A7 (known as psoriasin) is expressed in epidermal basal keratinocyte (Martinsson H et al.2005). During keratinocyte differentiation in epidermis, S100A7 redistributes to the cell periphery suggesting that S100A7 is released from differentiated keratinocytes (Broome AM et al. 2003; Ruse M et al. 2003). Extracellular S100A7 can act as an antibacterial agent restricting growth of E.coli (Glaser R et al. 2005). When purified from human cells the antimicrobial activity of S100A7 can be reversed by the addition of zinc suggesting that S100A7 may inhibit microbial growth through zinc chelation (Glaser R et al. 2005). Additionally, S100A7 has been reported to kill by permeabilizing bacterial membranes (Michalek M et al. 2009). The killing activity of S100A7 showed pH-dependent target specificity (Michalek M et al. 2009). At neutral pH, the Gram-negative bacterium E. coli was killed apparently without compromising its membrane, whereas at low pH exclusively the Gram-positive bacterium B. megaterium was killed by permeabilization of its cytoplasmic membrane (Michalek M et al. 2009).Structural studies revealed that S100A7 functions as (Ca2+)-bound homodimer, which can load two Zn2+ ions at symmetrically disposed sites across the dimer interface using residues His-86 and His-90 from one subunit and residues His-17 and Asp-24 from the other (Brodersen DE et al. 1999). Binding of Zn2+ is believed to stabilize the dimer and potentially mediate S100A7 function during infection (Brodersen DE et al. 1999). S100A7 and its paralog, S100A7A (S100A15 or koebnerisin) display 93% sequence identity (Wolf R et al. 2011; Murray JI et al. 2012). Human S100A7A (S100A15) showed antimicrobial activity against E. coli (Büchau AS et al. 2007). Moreover, structural and solution binding studies revealed similar affinities of zinc ion for S100A7 and S100A7A (S100A15) (Murray JI et al. 2012). Though the Reactome project describes psoriasin (S100A7) and koebnerisin (S100A7A) as antimicrobial proteins with the metal-chelating properties, additional studies are needed to more fully define the contribution of S100A7 and S100A7A to nutritional immunity.Particularly high expression of S100A7 and S100A7A was observed in inflamed psoriatic lesions, which are characterized by disturbed epidermal differentiation and inflammation (Madsen P et al. 1991). Circulating leukocytes (PBMCs) of patients with psoriasis produced increased levels of koebnerisin and psoriasin compared to healthy individuals (Batycka-Baran A et al. 2015). Both S100A proteins further acted as 'alarmins' on PBMC to induce proinflammatory cytokines implicated in the pathogenesis of psoriasis, such as IL-1beta, TNFalpha, IL6 and IL8 (Batycka-Baran A et al. 2015). However, inflammatory activities of S100A7 and S100A7A were found to serve distinct roles in epithelial homeostasis, inflammation, and cancer (Hattinger E et al. 2013; Wolf R et al. 2011; Murray JI et al. 2012). S100A7 signals through the receptor for advanced glycation products (RAGE) in a zinc-dependent manner, while S100A15 signals through a yet unidentified G-protein coupled receptor in a zinc-independent manner (Wolf R et al. 2011; Murray JI et al. 2012). Apart from inflammatory skin diseases an elevated expression of S100A7 was found in several epithelial cancers such as squamous cell carcinoma (SCC) of the skin, bladder, lung as well as in in situ ductal breast carcinoma (Celis JE et al. 1996; Al-Haddad S et al. 1999; Emberley ED et al. 2004; Moubayed N et al. 2007; Qi Z et al. 2015).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Shamovsky</vCard:Family>
+                      <vCard:Given>Veronica</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-09-19T04:24:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T10:59:36Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2015-10-05T00:39:09Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798489" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10026247" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19810752" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22747601" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-6798489" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15217497" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17136347" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1940442" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10595935" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17625598" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15740587" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8618345" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26055798" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12839573" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26053695" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19162067" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20596736" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12704215" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15568027" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23664757" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_6798489_input_158417" sboTerm="SBO:0000010" species="species_158417" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_6798489_input_6798557" sboTerm="SBO:0000010" species="species_6798557" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_6798489_output_6798500" sboTerm="SBO:0000011" species="species_6798500" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

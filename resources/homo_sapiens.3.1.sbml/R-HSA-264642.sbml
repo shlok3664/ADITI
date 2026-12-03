@@ -1,0 +1,1432 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 98 on 10/19/26, 2:21 AM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_264642" metaid="metaid_0" name="Acetylcholine Neurotransmitter Release Cycle">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Acetylcholine neurotransmitter release cycle involves synthesis of acetylecholine, loading of synaptic vesicles, docking and priming of the acetyl choline loaded synaptic vesicles and then release of acetylcholine. This cycle occurs in neurons of central nervous system (CNS), peripheral, autonomic and somatic nervous system. In the CNS, the acetylcholine is released by the presynaptic neurons into the synaptic cleft where the released acetylcholine is accessible to acetylcholine receptors located on the postsynaptic neurons.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Mahajan</vCard:Family>
+                  <vCard:Given></vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-10-09T16:46:23Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264642" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0006836" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:18029057" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_2" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_876" metaid="metaid_6" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_372525" metaid="metaid_9" name="clathrin-sculpted acetylcholine transport vesicle lumen" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0060202" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_984" metaid="metaid_12" name="extracellular region" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005576" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_373334" metaid="metaid_31" name="clathrin-sculpted acetylcholine transport vesicle membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_31">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0060201" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_76194" metaid="metaid_1" name="CoA-SH [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57287" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-76194" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_210372" metaid="metaid_3" name="Empty Acetylcholine Synaptic Vesicle [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P20336, P63027, Q16572, P21579). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210372" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P63027" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16572" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21579" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210372" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210372" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_210385" metaid="metaid_4" name="CPLX1 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14810" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210385" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210385" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210385" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_429572" metaid="metaid_5" name="SLC5A7 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9GZV3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-429572" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-429572-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-429572-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-429572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-429572" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_372513" metaid="metaid_7" name="SLC18A3 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372513" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-372513" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-372513" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_372525" constant="false" hasOnlySubstanceUnits="false" id="species_372511" metaid="metaid_8" name="H+ [clathrin-sculpted acetylcholine transport vesicle lumen]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15378" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-372511" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_264786" metaid="metaid_10" name="Acetylcholine Loaded Synaptic Vesicle [cytosol]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P20336, P63027, Q16572, P21579, 15355). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264786" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P63027" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16572" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21579" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15355" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-264786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-264786" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_188972" metaid="metaid_11" name="Cl- [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17996" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-188972" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_449128" metaid="metaid_13" name="STX1A [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16623" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-449128" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-6794247" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-449128" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-449128-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-449128-3" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_83910" metaid="metaid_14" name="Na+ [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29101" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-83910" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_352022" metaid="metaid_15" name="Cl- [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17996" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-352022" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_74113" metaid="metaid_16" name="Na+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29101" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-74113" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_264638" metaid="metaid_17" name="Cho [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15354" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-264638" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_168786" metaid="metaid_18" name="SYT1 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21579" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-168786" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-168786" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-168786" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_264643" metaid="metaid_19" name="AcCho [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15355" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-264643" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_372533" metaid="metaid_20" name="AcCho [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15355" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-372533" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_210461" metaid="metaid_21" name="RAB3A [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+          <p xmlns="http://www.w3.org/1999/xhtml">Rab3A, located in the synaptic vesicle membrane, interacts with RIM ( Rab3A interacting Molecule) and with Doc2. These interactions are beleived to initiate the process of priming which precedes the fuison of the synaptic vesicle with the plasma membrane.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20336" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210461" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210461-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210461-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210461-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210461-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210461-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210461-5" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-210461" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-210461-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-210461-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-210461" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_372534" metaid="metaid_22" name="Docked acetylcholine loaded Synaptic Vesicle [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P61764, Q13136, P20336, P63027, O75335, P21579, 15355, O75334, O95153, O75145, Q16623, Q16572, Q86UR5, P60880, O14795, O14810). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+          <p xmlns="http://www.w3.org/1999/xhtml">Acetylcholine synaptic vesicle contains Rab3 ( GTPase), synaptobrevin/VAMP ( V-SNARE), VGLUT1 (Glutamate transporter) and synpatotagmin which is beleived to be a Ca2+ sensor and plays a role in the synaptic vesicle fusion process.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372534" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61764" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13136" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20336" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P63027" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75335" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21579" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15355" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75334" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95153" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75145" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16623" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16572" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q86UR5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P60880" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14795" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-372534" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-372534" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_210374" metaid="metaid_23" name="RIMS1:UNC13B:BZRAP1:Alpha-liprin [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q13136, Q86UR5, O75335, O75334, O95153, O75145, O14795). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+          <p xmlns="http://www.w3.org/1999/xhtml">Rab3A, located in the synaptic vesicle membrane, interacts with RIM ( Rab3A interacting Molecule) and with Doc2. These interactions are beleived to initiate the process of priming which precedes the fuison of the synaptic vesicle with the plasma membrane.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11278839" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12871946" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210374" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13136" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q86UR5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75335" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75334" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95153" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O75145" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14795" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210374" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210374" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_264616" metaid="metaid_24" name="CHAT [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_24">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P28329" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264616" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-264616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-264616" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_264618" metaid="metaid_25" name="Cho [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_25">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15354" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-264618" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_70106" metaid="metaid_26" name="H+ [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_26">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15378" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-70106" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_210514" metaid="metaid_27" name="STXBP1-1 [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+          <p xmlns="http://www.w3.org/1999/xhtml">Munc 18 interacts with syntaxin in the plasma membrane, with Mint (Munc 18 interacting) which in turn interacts with CASK and neurexins. Munc18 also interacts with granulophilin. Granulophilin is interacts simultaneously with syntaxin and Munc18. These interactions are believed to be involved in the docking of the synaptic vesicle to the plasma membrane. However, the sequence of events is unclear.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_27">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11010978" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61764" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210514" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-6794254" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-210514" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-210514" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_113592" metaid="metaid_28" name="ATP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_28">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-113592" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_76183" metaid="metaid_29" name="Ac-CoA [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_29">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57288" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-76183" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_373334" constant="false" hasOnlySubstanceUnits="false" id="species_264619" metaid="metaid_30" name="SLC18A3 [clathrin-sculpted acetylcholine transport vesicle membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_30">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16572" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264619" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-264619" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-264619" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_2029017" metaid="metaid_32" name="SNAP25 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_32">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P60880" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2029017" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasVersion>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols4/ontologies/mod/terms?obo_id=MOD:00115" />
+                </rdf:Bag>
+              </bqbiol:hasVersion>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2029017-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2029017-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-2029017-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-2029017-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-2029017-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-2029017-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-2029017-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-2029017" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-2029017-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-2029017-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-2029017" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_210441" metaid="metaid_33" name="SNARE complex [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q16623, P63027, P60880). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_33">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-210441" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16623" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P63027" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P60880" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-210441" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-210441" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_29370" metaid="metaid_34" name="ADP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_34">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:456216" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-29370" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_876" fast="false" id="reaction_429594" metaid="metaid_35" name="SLC5A7 cotransports Cho, Cl-, Na+ from extracellular region to cytosol" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The human SLC5A7 gene encodes a sodium- and chloride-dependent, high affinity choline transporter, CHT (Apparsundaram et al. 2000). CHT transports choline (Cho) from the extracellular space into neuronal cells and is dependent on Na+ and Cl- ions for transport (Okuda and Haga 2000). Choline uptake is the rate-limiting step in acetylcholine synthesis.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_35">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-07-17T09:28:11Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-07-17T09:28:11Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-429594" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11027560" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11068039" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-429594" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0015220" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_429594_input_74113" sboTerm="SBO:0000010" species="species_74113" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_429594_input_264638" sboTerm="SBO:0000010" species="species_264638" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_429594_input_188972" sboTerm="SBO:0000010" species="species_188972" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_429594_output_83910" sboTerm="SBO:0000011" species="species_83910" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_429594_output_352022" sboTerm="SBO:0000011" species="species_352022" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_429594_output_264618" sboTerm="SBO:0000011" species="species_264618" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_429594_catalyst_429572" sboTerm="SBO:0000013" species="species_429572" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_264622" metaid="metaid_36" name="Cho is acetylated to AcCho by CHAT" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">In the cytosol, choline O-acetyltransferase (CHAT) acetylates choline (Cho) to produce acetylcholine (AcCho) (Toussaint 1992).AcCho is synthesised in the cytoplasm of cholinergic neurons from acetyl-CoA and Cho by CHAT enzyme.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_36">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T16:46:23Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264622" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1339386" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264622" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004102" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:2.3.1.6" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_264622_input_264618" sboTerm="SBO:0000010" species="species_264618" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_264622_input_76183" sboTerm="SBO:0000010" species="species_76183" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_264622_output_76194" sboTerm="SBO:0000011" species="species_76194" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_264622_output_264643" sboTerm="SBO:0000011" species="species_264643" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_264622_catalyst_264616" sboTerm="SBO:0000013" species="species_264616" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_264615" metaid="metaid_37" name="Loading of acetylcholine in synaptic vesicles" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Acetylcholine is actively transported from the cytosol to the lumen of the synaptic vesicle by vesicular acetylcholine transporter. Two protons are exchanged for 1 molecule of acetylcholine. The vesicular acetylcholine transporter is located in the membrane of the synaptic vesicle.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_37">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264615" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8071310" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-264615" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005277" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_264615_input_210372" sboTerm="SBO:0000010" species="species_210372" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_264615_input_264643" sboTerm="SBO:0000010" species="species_264643" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_264615_input_372511" sboTerm="SBO:0000010" species="species_372511" stoichiometry="2" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_264615_output_70106" sboTerm="SBO:0000011" species="species_70106" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_264615_output_264786" sboTerm="SBO:0000011" species="species_264786" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_264615_catalyst_264619" sboTerm="SBO:0000013" species="species_264619" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_372505" metaid="metaid_38" name="Acetylcholine synaptic vesicle docking and priming" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Docking and priming of acetylcholine loaded transport vesicle occurs once the synaptic vesicle has moved from the cytoplasm to a region apposed to the plasma membrane. The details of the docking and priming reaction have been worked out using synaptic vesicles loaded with glutamate and similar reactions may occur during the transport cycle of acetylcholine. The vesicle is held in close apposition to the plasma membrane by several proteins that bridge the synaptic vesicle to the plasma membrane. Some of these proteins are in the plasma membrane while others are in the synaptic vesicle. Vesicle fusion is preceded by a priming event where molecular interactions between the docked vesicle and the plasma membrane undergo changes. The molecules in the docking and the priming process are known, however, the exact sequence and the precise molecular changes involved in docking and priming are not well dissected. In this reaction the process of docking and priming has been condensed. It is known that Munc18 along with its interactors is critical for membrane docking and fusion events while Munc 13 along with its interacting proteins is central to priming. Munc 13 could act as a positive regulator for the priming recation. Finally the primed fusion complex is clamped in the pre-fusion form by a Complexin. Complexins are Ca2+ independent cytosolic proteins that bind to partly or fully assembled SNARE complexes. Complexins play both a positive and a negative role in the release process.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_38">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-06-26T15:29:42Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372505" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9701566" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10440375" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17989281" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15935055" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372505" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0000149" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17301226" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_372505_input_210385" sboTerm="SBO:0000010" species="species_210385" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372505_input_210374" sboTerm="SBO:0000010" species="species_210374" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372505_input_264786" sboTerm="SBO:0000010" species="species_264786" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372505_input_210514" sboTerm="SBO:0000010" species="species_210514" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372505_input_449128" sboTerm="SBO:0000010" species="species_449128" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372505_input_2029017" sboTerm="SBO:0000010" species="species_2029017" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_372505_output_372534" sboTerm="SBO:0000011" species="species_372534" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_372505_catalyst_264786" sboTerm="SBO:0000013" species="species_264786" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_372529" metaid="metaid_39" name="Release of acetylcholine at the synapse" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Once vesicles are docked, primed and ready to be released fusion of the synaptic vesicle with the plasma membrane can be triggered by an influx of Ca2+ through the voltage gated Ca2+ channels (N, P/Q, R, and L type). Ca2+ influx initiates a cascade of events in which the Ca2+ sensing protein, synaptotagmin-1 (sty-1) is central. Sty-1 promotes the membrane fusion between the synaptic vesicle and the plasma membrane by Ca2+ dependant induction of membrane curvature. Synaptotagmin competes with SNARE complex binding in a Ca2+ dependent manner thereby displacing complexin-1 and causing membrane curvature and fusion of the synaptic vesicle with the plasma membrane. The fusion is characterized by the formation of a trans SNARE complex in which SNAP 25, syntaxin and synaptobrevin along with synaptotagmin, and Rab3a either become a part of the plasma membrane or membrane delimited in the vesicular membrane. Vesicle fusion ultimately results in the release of the acetylcholine into the synaptic cleft.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_39">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Wen</vCard:Family>
+                      <vCard:Given>Hua</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-06-26T15:29:42Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2026-10-09T14:01:13Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-01-24T14:37:34Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372529" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12519779" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17478680" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17891149" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-372529" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0000149" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16990140" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_372529_input_372534" sboTerm="SBO:0000010" species="species_372534" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_372529_output_210385" sboTerm="SBO:0000011" species="species_210385" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_210374" sboTerm="SBO:0000011" species="species_210374" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_168786" sboTerm="SBO:0000011" species="species_168786" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_372513" sboTerm="SBO:0000011" species="species_372513" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_210514" sboTerm="SBO:0000011" species="species_210514" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_210461" sboTerm="SBO:0000011" species="species_210461" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_372533" sboTerm="SBO:0000011" species="species_372533" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_372529_output_210441" sboTerm="SBO:0000011" species="species_210441" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_372529_catalyst_372534" sboTerm="SBO:0000013" species="species_372534" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_373334" fast="false" id="reaction_349520" metaid="metaid_40" name="Re-acidification of acetylcholine transport vesicles" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The proton gradient for the acetylcholine uptake is provided by vH+ type ATPase pump located in the synaptic vesicle membrane.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_40">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Mahajan</vCard:Family>
+                      <vCard:Given></vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Hunter College School of Health Sciences</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-05-09T00:27:56Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T06:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-01-14T13:01:52Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-349520" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7401925" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-349520" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_349520_input_70106" sboTerm="SBO:0000010" species="species_70106" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_349520_input_113592" sboTerm="SBO:0000010" species="species_113592" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_349520_output_372511" sboTerm="SBO:0000011" species="species_372511" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_349520_output_29370" sboTerm="SBO:0000011" species="species_29370" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>
