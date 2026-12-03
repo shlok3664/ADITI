@@ -142,8 +142,8 @@ class SBMLPathwayConverter:
                 unique_metabolites=True,
             )
 
-            reactions.append(
-                Reaction(
+            try:
+                reaction = Reaction(
                     name=parsed_reaction.name,
                     reactants=reactants,
                     products=products,
@@ -156,7 +156,12 @@ class SBMLPathwayConverter:
                         ),
                     ),
                 )
-            )
+            except (TypeError, ValueError) as error:
+                raise SBMLConversionError(
+                    f"Could not construct reaction '{identifier}': {error}"
+                ) from error
+
+            reactions.append(reaction)
 
         try:
             return Pathway(

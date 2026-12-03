@@ -87,14 +87,9 @@ class Reaction(BiologicalEntity):
                 "Reaction modifiers must be provided as a tuple."
             )
 
-        if not self.reactants:
+        if not self.reactants and not self.products:
             raise ValueError(
-                "A reaction must contain at least one reactant."
-            )
-
-        if not self.products:
-            raise ValueError(
-                "A reaction must contain at least one product."
+                "A reaction must contain at least one reactant or product."
             )
 
         if not isinstance(self.reversible, bool):

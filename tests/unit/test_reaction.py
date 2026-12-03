@@ -208,20 +208,33 @@ def test_reject_reaction_name_with_whitespace():
         )
 
 
-def test_reject_empty_reactants():
-    with pytest.raises(ValueError, match="at least one reactant"):
+def test_allow_reaction_without_reactants():
+    reaction = Reaction(
+        name="Source reaction",
+        reactants=(),
+        products=(ReactionParticipant(Metabolite(name="B")),),
+    )
+
+    assert reaction.reactants == ()
+    assert len(reaction.products) == 1
+
+
+def test_allow_reaction_without_products():
+    reaction = Reaction(
+        name="Sink reaction",
+        reactants=(ReactionParticipant(Metabolite(name="A")),),
+        products=(),
+    )
+
+    assert len(reaction.reactants) == 1
+    assert reaction.products == ()
+
+
+def test_reject_reaction_without_reactants_or_products():
+    with pytest.raises(ValueError, match="at least one reactant or product"):
         Reaction(
-            name="Example reaction",
+            name="Empty reaction",
             reactants=(),
-            products=(ReactionParticipant(Metabolite(name="B")),),
-        )
-
-
-def test_reject_empty_products():
-    with pytest.raises(ValueError, match="at least one product"):
-        Reaction(
-            name="Example reaction",
-            reactants=(ReactionParticipant(Metabolite(name="A")),),
             products=(),
         )
 

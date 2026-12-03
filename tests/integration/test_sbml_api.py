@@ -151,6 +151,56 @@ def test_sbml_endpoint_supports_force_directed_layout(
     assert len(response.json()["nodes"]) == 3
 
 
+@pytest.mark.parametrize(
+    "empty_side",
+    ["reactants", "products"],
+)
+def test_sbml_endpoint_supports_source_and_sink_reactions(
+    client: TestClient,
+    empty_side: str,
+) -> None:
+    reactants = (
+        '<listOfReactants><speciesReference species="glucose" '
+        'stoichiometry="1"/></listOfReactants>'
+        if empty_side != "reactants" else ""
+    )
+    products = (
+        '<listOfProducts><speciesReference species="pyruvate" '
+        'stoichiometry="1"/></listOfProducts>'
+        if empty_side != "products" else ""
+    )
+    document = f"""<sbml
+        xmlns="http://www.sbml.org/sbml/level3/version2/core"
+        level="3" version="2">
+        <model id="source_sink_test" name="Source/Sink test">
+            <listOfSpecies>
+                <species id="glucose" name="Glucose"/>
+                <species id="pyruvate" name="Pyruvate"/>
+            </listOfSpecies>
+            <listOfReactions>
+                <reaction id="boundary" name="Boundary reaction">
+                    {reactants}
+                    {products}
+                </reaction>
+            </listOfReactions>
+        </model>
+    </sbml>""".encode()
+
+    response = client.post(
+        "/api/v1/pathways/import/sbml",
+        content=document,
+        headers={
+            "Origin": "http://localhost:5173",
+            "Content-Type": "application/sbml+xml",
+        },
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == "http://localhost:5173"
+    assert len(response.json()["nodes"]) == 2
+    assert len(response.json()["edges"]) == 1
+
+
 def test_sbml_endpoint_rejects_unknown_layout(
     client: TestClient,
     sbml_document: bytes,
